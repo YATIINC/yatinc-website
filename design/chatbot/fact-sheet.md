@@ -17,14 +17,14 @@ Last drafted: 2026-12-07.
 - **Approach (from the site):** pragmatic and client-first. The team does not only advise, it works alongside clients to implement meaningful change.
 - **Experience areas (from the site):** strategy, operations, technology and organizational transformation.
 
-## 2. Numbers shown on the website  **[CONFIRM all four]**
+## 2. Numbers shown on the website  **(confirmed by the owner 2026-12-07)**
 
 | Claim on the site | Confirm it is true and current |
 |---|---|
-| 25+ years of experience | [CONFIRM] |
-| 20+ clients served | [CONFIRM] |
-| 98% satisfaction rate | [CONFIRM] (how is this measured? the assistant may be asked) |
-| 20+ industries | [CONFIRM] |
+| 25+ years of experience | Confirmed: from the owner's own career and client work |
+| 20+ clients served | Confirmed: from the owner's own career and client work |
+| 98% satisfaction rate | Confirmed. How it is measured is not on record, so the assistant says it does not know and offers the team |
+| 20+ industries | Confirmed: from the owner's own career and client work |
 
 Also on the site, **[CONFIRM]**: "premier consulting firm" and "seasoned consultants with decades of experience". The assistant will avoid superlatives such as "premier" or "best" unless you tell it to use them.
 

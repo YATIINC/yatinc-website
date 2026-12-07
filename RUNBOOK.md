@@ -114,7 +114,7 @@ Keep `main` and `staging` identical after every publish.
 ### Change text, numbers or services
 Edit `index.html`. The homepage numbers (25+ years, 20+ clients, 98% satisfaction, 20+ industries) are typed in by hand. Keep them true, and review them each year.
 
-The **logo story** appears in two places on the home page (the numbered key beside the logo in "Who we are", and the "Why a beehive?" cards) and in `api/_lib/knowledge.md` (so the assistant can explain it). Change all three together. The numbered pins on the logo are positioned by percentages in `index.html` (`class="pin"`); if the logo image changes, move them.
+The **logo story** appears in two places on the home page (the "Read the story of our symbol" link under the logo in "Who we are", which leads to the "Why a beehive?" cards) and in `api/_lib/knowledge.md` (so the assistant can explain it). Change both together.
 
 ### Change the phone number, address or email
 Update it in **three** places in `index.html`: the visible contact section, the structured data near the top (`"telephone"`, `"address"`, `"email"`), and `privacy.html` (Contact us). Search for the old value to find them all:

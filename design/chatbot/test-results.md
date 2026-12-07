@@ -28,6 +28,6 @@ Run on 2026-12-07 against a Vercel preview of branch `claude/adoring-sagan-yutvt
 
 ## Still to check by a person
 - Tone and wording on your real staging site, on a phone.
-- The 98% / 25+ / 20+ numbers, response time, and Census statistic are left out until you confirm them; decide whether to add them.
+- The 98% / 25+ / 20+ numbers were confirmed by the owner on 2026-12-07 and are now in the knowledge file. The response time and the Census statistic are still left out until confirmed.
 - A few conversations that run long (10+ messages), and a visitor who changes their mind mid-handoff.
 - Cost per conversation after a week of real use (Anthropic Console, Usage).

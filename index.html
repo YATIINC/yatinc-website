@@ -137,7 +137,7 @@ section{padding:5.5rem 5%}
   align-items:center;margin-top:3rem;
 }
 .about-text p{font-size:1.0625rem;color:#4f4636;margin-bottom:1.1rem;line-height:1.75;max-width:65ch}
-/* Annotated logo: numbered pins sit on the parts of the logo, and the numbered key explains each one */
+/* Logo card: the logo and a link to the full story ("Why a beehive?" below) */
 .logo-map{
   margin:0;border-radius:20px;background:#fff;border:1px solid var(--border);
   padding:1.5rem 1.5rem 1.25rem;position:relative;overflow:hidden;
@@ -148,26 +148,7 @@ section{padding:5.5rem 5%}
 }
 .logo-map-art{position:relative;width:min(250px,70%);margin:0 auto}
 .logo-map-art img{display:block;width:100%;height:auto}
-.pin{
-  position:absolute;transform:translate(-50%,-50%);
-  width:26px;height:26px;border-radius:50%;
-  background:var(--olive);color:#fff;border:2px solid #fff;
-  box-shadow:0 2px 6px rgba(43,36,22,0.35);
-  font-size:0.8125rem;font-weight:700;line-height:22px;text-align:center;
-  pointer-events:none;
-}
-.logo-key{
-  position:relative;list-style:none;margin:1.25rem 0 0;padding:0;
-  display:grid;grid-template-columns:1fr 1fr;gap:0.75rem 1.25rem;counter-reset:key;
-}
-.logo-key li{counter-increment:key;display:grid;grid-template-columns:22px 1fr;column-gap:0.5rem;font-size:0.875rem;line-height:1.4;color:var(--warm-gray)}
-.logo-key li::before{
-  content:counter(key);width:22px;height:22px;border-radius:50%;
-  background:var(--olive);color:#fff;font-size:0.75rem;font-weight:700;line-height:22px;text-align:center;
-  grid-row:1 / span 2;margin-top:1px;
-}
-.logo-key strong{color:var(--olive);font-weight:600}
-.logo-more{position:relative;margin:1rem 0 0;font-size:0.9375rem}
+.logo-more{position:relative;margin:1rem 0 0;font-size:0.9375rem;text-align:center}
 .logo-more a{font-weight:600;color:var(--olive);text-decoration:underline;text-decoration-color:var(--honey);text-underline-offset:4px}
 .logo-more a:hover{color:var(--olive-light)}
 
@@ -256,9 +237,6 @@ section{padding:5.5rem 5%}
   .about-grid,.contact-layout{grid-template-columns:1fr;gap:2rem}
   .stats-bar{gap:2rem}
 }
-@media(max-width:420px){
-  .logo-key{grid-template-columns:1fr}
-}
 </style>
 </head>
 <body>
@@ -311,18 +289,8 @@ section{padding:5.5rem 5%}
       <figure class="logo-map">
         <div class="logo-map-art">
           <img src="logo-full.png" width="648" height="800" alt="The YATI INC logo: a golden beehive hanging from a tree branch, with the name YATI INC in thin lettering below" onerror="this.remove()"/>
-          <span class="pin" style="left:82%;top:47%" aria-hidden="true">1</span>
-          <span class="pin" style="left:30%;top:7%" aria-hidden="true">2</span>
-          <span class="pin" style="left:28%;top:64%" aria-hidden="true">3</span>
-          <span class="pin" style="left:4%;top:94%" aria-hidden="true">4</span>
         </div>
         <figcaption>
-          <ol class="logo-key" aria-label="What the parts of the logo stand for">
-            <li><span><strong>The beehive</strong><br>Hard work, teamwork and organization</span></li>
-            <li><span><strong>The tree branch</strong><br>Organic growth and a strong foundation</span></li>
-            <li><span><strong>Golden-yellow</strong><br>Warmth, energy and optimism</span></li>
-            <li><span><strong>Clean lettering</strong><br>Approachable and straightforward</span></li>
-          </ol>
           <p class="logo-more"><a href="#hive">Read the story of our symbol ↓</a></p>
         </figcaption>
       </figure>
