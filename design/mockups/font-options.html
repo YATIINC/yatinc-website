@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1200px;background:#fff;font-family:'Inter',sans-serif;color:#2B2416;padding:24px;-webkit-font-smoothing:antialiased}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#FFFBF0;border:1px solid #EDE4C8;border-radius:14px;padding:26px 26px 30px;min-height:470px}
+.tag{font:600 12px/1 'Inter';letter-spacing:.1em;text-transform:uppercase;color:#D4960A;margin-bottom:6px}
+.name{font:600 19px/1.3 'Inter';color:#2B2416;margin-bottom:4px}
+.why{font:400 13.5px/1.5 'Inter';color:#7A7060;margin-bottom:22px;min-height:60px}
+.brand{display:flex;align-items:center;gap:8px;margin-bottom:20px;color:#3D4A1E}
+.hex{width:22px;height:22px;border-radius:6px;background:#F5B922}
+h1{color:#3D4A1E;font-size:42px;line-height:1.12;margin-bottom:6px}
+.up{color:#7A7060;font-size:13px;margin-bottom:18px}
+h2{color:#3D4A1E;font-size:22px;line-height:1.25;margin-bottom:8px}
+p{font-size:14.5px;line-height:1.7;color:#4f4636}
+/* 1: today */
+.a .brand b{font:600 20px 'Source Serif 4',serif}
+.a h1,.a h2{font-family:'Source Serif 4',Georgia,serif;font-weight:600}
+/* 2: steadier serif — optical size pinned */
+.b .brand b{font:600 20px 'Source Serif 4',serif;font-variation-settings:"opsz" 24}
+.b h1,.b h2{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-variation-settings:"opsz" 24}
+/* 3: Inter only */
+.c .brand b{font:700 18px 'Inter',sans-serif;letter-spacing:.04em}
+.c h1,.c h2{font-family:'Inter',sans-serif;font-weight:700;letter-spacing:-.02em}
+.c h1{font-size:38px}
+</style></head><body>
+<div class="row">
+<div class="card a"><div class="tag">Option 1 · what you have</div><div class="name">Serif headings, auto cut</div>
+<div class="why">Source Serif 4 + Inter. The serif changes shape with size: big headings get thin hairlines, small ones look sturdier.</div>
+<div class="brand"><div class="hex"></div><b>YATI INC</b></div>
+<h1>Privacy Policy</h1><div class="up">Last updated: December 7, 2026</div>
+<h2>Information we collect</h2><p>When you use the contact form, we receive the details you enter: your name, email address, company and message.</p></div>
+
+<div class="card b"><div class="tag">Option 2 · recommended</div><div class="name">Serif headings, steady cut</div>
+<div class="why">Same fonts, but the serif is locked to one sturdy shape at every size, so all headings and the wordmark match.</div>
+<div class="brand"><div class="hex"></div><b>YATI INC</b></div>
+<h1>Privacy Policy</h1><div class="up">Last updated: December 7, 2026</div>
+<h2>Information we collect</h2><p>When you use the contact form, we receive the details you enter: your name, email address, company and message.</p></div>
+
+<div class="card c"><div class="tag">Option 3 · simplest</div><div class="name">One font: Inter</div>
+<div class="why">Modern and tech-leaning, a closer match to the logo's clean sans wordmark. Fewer files, nothing to mismatch.</div>
+<div class="brand"><div class="hex"></div><b>YATI INC</b></div>
+<h1>Privacy Policy</h1><div class="up">Last updated: December 7, 2026</div>
+<h2>Information we collect</h2><p>When you use the contact form, we receive the details you enter: your name, email address, company and message.</p></div>
+</div></body></html>

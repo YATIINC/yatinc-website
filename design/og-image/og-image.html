@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"/>
+<style>@font-face{font-family:'Inter';font-weight:400 700;src:url(../../fonts/inter-latin.woff2) format('woff2')}</style>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:630px;overflow:hidden}
+body{
+  background:#FFFBF0;font-family:'Inter',sans-serif;color:#2B2416;position:relative;
+  -webkit-font-smoothing:antialiased;
+}
+/* soft honey glow behind the logo */
+.glow{position:absolute;left:-120px;top:-40px;width:760px;height:760px;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%, #FDF3D0 0%, rgba(253,243,208,0) 68%)}
+/* olive band on the right edge */
+.band{position:absolute;right:0;top:0;bottom:0;width:22px;background:#3D4A1E}
+.band::after{content:'';position:absolute;left:0;right:0;top:0;height:140px;background:#F5B922}
+.logo{position:absolute;left:96px;top:128px;width:380px;height:auto}
+.text{position:absolute;left:560px;top:0;bottom:0;width:560px;display:flex;flex-direction:column;justify-content:center}
+.badge{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;
+  background:#FDF3D0;border:1px solid #F0D87A;color:#D4960A;
+  font-size:19px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;
+  padding:8px 20px;border-radius:100px;margin-bottom:30px}
+.badge::before{content:'';width:10px;height:10px;border-radius:50%;background:#F5B922}
+.name{font-weight:700;font-size:96px;line-height:1;
+  color:#3D4A1E;letter-spacing:.03em;margin-bottom:28px}
+.tag{font-weight:700;font-size:38px;line-height:1.2;color:#3D4A1E;
+  letter-spacing:-.025em;margin-bottom:34px}
+.tag .accent{color:#D4960A}
+.url{font-size:26px;font-weight:600;color:#7A7060;letter-spacing:.02em;display:flex;align-items:center;gap:14px}
+.url::before{content:'';width:34px;height:3px;background:#F5B922;border-radius:2px}
+</style></head>
+<body>
+<div class="glow"></div>
+<img class="logo" src="../../logo.png" alt=""/>
+<div class="text">
+  <div class="badge">Consulting &amp; Professional Services</div>
+  <div class="name">YATI INC</div>
+  <div class="tag">Strategy that <span class="accent">moves</span><br/>your business forward</div>
+  <div class="url">yatinc.us</div>
+</div>
+<div class="band"></div>
+</body></html>
