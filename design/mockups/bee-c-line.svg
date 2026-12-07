@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Line bee">
+<g fill="none" stroke="#3D4A1E" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="26" cy="22" rx="7.500" ry="11" transform="rotate(-22 26 22)" fill="#fff"/>
+  <ellipse cx="38" cy="21" rx="7.500" ry="11" transform="rotate(14 38 21)" fill="#fff"/>
+  <path d="M12 34 L5 38 L12 42"/>
+  <ellipse cx="31" cy="38" rx="19" ry="13.500" fill="#FDF3D0"/>
+  <path d="M26 25.500 q-3 12.500 0 25 M37 25.500 q3 12.500 0 25"/>
+  <circle cx="51" cy="37" r="6.500" fill="#fff"/>
+  <path d="M50 31 q0 -6 5 -8 M54 33 q4 -4 7 -3"/>
+</g>
+<circle cx="31.500" cy="38" r="2.600" fill="#F5B922"/></svg>

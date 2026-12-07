@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Assistant bee options</title>
+<style>
+:root{--honey:#F5B922;--honey-dark:#D4960A;--honey-light:#FDF3D0;--olive:#3D4A1E;--cream:#FFFBF0;--bark:#2B2416;--warm-gray:#7A7060;--border:#EDE4C8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--bark);padding:40px 48px 36px;width:1280px}
+h1{font-size:28px;color:var(--olive);letter-spacing:-.02em;margin-bottom:6px}
+.sub{color:var(--warm-gray);font-size:15px;margin-bottom:28px}
+.row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:20px 20px 18px}
+.card .tag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--honey-dark)}
+.card h2{font-size:18px;color:var(--olive);margin:4px 0 2px}
+.card p{font-size:13.5px;line-height:1.5;color:var(--warm-gray)}
+.big{height:150px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 60% 40%,var(--honey-light),transparent 72%);border-radius:12px;margin:12px 0}
+.big img{height:128px;width:auto}
+.use{display:flex;align-items:center;gap:10px;margin-top:10px}
+.avatar{width:36px;height:36px;border-radius:50%;background:#fff;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex:none}
+.avatar img{width:26px;height:26px}
+.avatar.dark{background:#fff;border:0}
+.msg{background:var(--honey-light);border:1px solid var(--border);border-radius:14px;border-bottom-left-radius:4px;padding:8px 12px;font-size:13.5px;line-height:1.4}
+.head{display:flex;align-items:center;gap:8px;background:var(--olive);color:#fff;border-radius:10px;padding:8px 10px;font-weight:700;font-size:14px;margin-top:10px}
+.head .avatar{width:32px;height:32px;border:0}
+.head .avatar img{width:22px;height:22px}
+.badge{background:var(--honey);color:var(--bark);font-size:10.5px;padding:1px 7px;border-radius:99px;margin-left:4px}
+.tiny{display:flex;gap:12px;align-items:center;margin-top:10px;font-size:12px;color:var(--warm-gray)}
+.tiny img{height:20px}
+.tiny .dot{background:#fff;border:1px solid var(--border);border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center}
+.tiny .dot img{height:18px}
+.note{margin-top:22px;font-size:13px;color:var(--warm-gray);line-height:1.5}
+</style></head><body>
+<h1>The assistant's bee: three options</h1>
+<p class="sub">Original drawings in the logo's colors (outline #333333, honey #FCCD36, shade #E09B2B). Faceless on purpose, so it reads as a helper and not a person. The "AI" badge stays. The current hive avatar is shown first for comparison.</p>
+<div class="row">
+  <div class="card"><div class="tag">Now</div><h2>Hive (current)</h2><p>The logo itself, in a white circle. Strongest brand link, no new artwork.</p>
+    <div class="big"><img src="../../logo.png" alt=""></div>
+    <div class="use"><div class="avatar"><img src="../../logo.png" alt=""></div><div class="msg">Hi, I'm the YATI INC website assistant, an AI.</div></div>
+    <div class="head"><span class="avatar"><img src="../../logo.png" alt=""></span>YATI Assistant<span class="badge">AI</span></div>
+    <div class="tiny"><span class="dot"><img src="../../logo.png" alt=""></span>at 18px</div></div>
+  <div class="card"><div class="tag">Option A</div><h2>Worker bee</h2><p>Side view with a thick dark outline, like the logo. Clearly a bee, friendly and busy.</p>
+    <div class="big"><img src="bee-a-worker.svg" alt=""></div>
+    <div class="use"><div class="avatar"><img src="bee-a-worker.svg" alt=""></div><div class="msg">Hi, I'm the YATI INC website assistant, an AI.</div></div>
+    <div class="head"><span class="avatar"><img src="bee-a-worker.svg" alt=""></span>YATI Assistant<span class="badge">AI</span></div>
+    <div class="tiny"><span class="dot"><img src="bee-a-worker.svg" alt=""></span>at 18px</div></div>
+  <div class="card"><div class="tag">Option B</div><h2>Round bee</h2><p>Chubby, front-facing, simplest shapes. Holds up best when very small, and feels the warmest.</p>
+    <div class="big"><img src="bee-b-round.svg" alt=""></div>
+    <div class="use"><div class="avatar"><img src="bee-b-round.svg" alt=""></div><div class="msg">Hi, I'm the YATI INC website assistant, an AI.</div></div>
+    <div class="head"><span class="avatar"><img src="bee-b-round.svg" alt=""></span>YATI Assistant<span class="badge">AI</span></div>
+    <div class="tiny"><span class="dot"><img src="bee-b-round.svg" alt=""></span>at 18px</div></div>
+  <div class="card"><div class="tag">Option C</div><h2>Line bee</h2><p>One thin olive line with a honey center, like the logo's thin lettering. Calmest and most modern, least playful.</p>
+    <div class="big"><img src="bee-c-line.svg" alt=""></div>
+    <div class="use"><div class="avatar"><img src="bee-c-line.svg" alt=""></div><div class="msg">Hi, I'm the YATI INC website assistant, an AI.</div></div>
+    <div class="head"><span class="avatar"><img src="bee-c-line.svg" alt=""></span>YATI Assistant<span class="badge">AI</span></div>
+    <div class="tiny"><span class="dot"><img src="bee-c-line.svg" alt=""></span>at 18px</div></div>
+</div>
+<p class="note">Where it would go: next to each reply in the chat (and optionally in the chat header). The hive stays on the launcher button and in the top bar. Each option is also saved as its own file (<code>bee-a-worker.svg</code>, <code>bee-b-round.svg</code>, <code>bee-c-line.svg</code>).</p>
+</body></html>

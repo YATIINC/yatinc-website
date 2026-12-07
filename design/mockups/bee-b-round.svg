@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Round bee">
+<defs><clipPath id="b-body"><circle cx="32" cy="38" r="17"/></clipPath></defs>
+<g stroke="#333333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="17" cy="26" rx="7" ry="10" transform="rotate(-35 17 26)" fill="#fff" fill-opacity=".92"/>
+  <ellipse cx="47" cy="26" rx="7" ry="10" transform="rotate(35 47 26)" fill="#fff" fill-opacity=".92"/>
+  <path d="M28 22 q-2 -7 -6 -9 M36 22 q2 -7 6 -9" fill="none" stroke-width="2.500"/>
+  <circle cx="21.500" cy="12.500" r="2.200" fill="#333333" stroke="none"/><circle cx="42.500" cy="12.500" r="2.200" fill="#333333" stroke="none"/>
+  <circle cx="32" cy="38" r="17" fill="#FCCD36"/>
+  <g clip-path="url(#b-body)" stroke="none"><rect x="10" y="33" width="44" height="6" fill="#333333"/><rect x="10" y="45" width="44" height="6" fill="#333333"/><ellipse cx="32" cy="52" rx="17" ry="6" fill="#E09B2B" opacity=".55"/></g>
+  <circle cx="32" cy="38" r="17" fill="none"/>
+</g></svg>

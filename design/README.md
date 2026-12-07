@@ -12,6 +12,7 @@ This folder is for the team only. It is **not published** to the website (see `.
 | `mockups/font-options.png` | Side-by-side comparison of three typeface options, using real site text | Decision record |
 | `mockups/font-options.html` | Source of that comparison | Decision record |
 | `mockups/share-image-v1-serif.png` | First version of the share image (serif headings) | **Superseded** by the Inter version |
+| `mockups/bee-options.html`, `bee-options.png`, `bee-a-worker.svg`, `bee-b-round.svg`, `bee-c-line.svg` | Three candidate bee avatars for the chat assistant (worker bee, round bee, line bee) shown next to the current hive avatar. Original drawings in the logo's colors. Not used on the site yet, awaiting a choice | Proposal |
 | `screenshots/home-desktop.png`, `home-mobile.png` | The home page as published on 2026-12-07 | Reference |
 | `screenshots/privacy-desktop.png`, `privacy-mobile.png` | The privacy page as published on 2026-12-07 | Reference |
 | `screenshots/solutions-desktop.png`, `solutions-mobile.png` | The Solutions page as built on 2026-12-07 (draft until merged) | Reference |
