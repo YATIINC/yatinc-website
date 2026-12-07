@@ -20,7 +20,7 @@ const fake = http.createServer((req, res) => {
     if (/ERR/.test(last)) { res.writeHead(500, { "content-type": "application/json" }); return res.end(JSON.stringify({ type: "error", error: { type: "api_error", message: "x" } })); }
     if (/lead|contact|talk/i.test(last)) out = msg([{ type: "text", text: "I've put your details below. Please check them and press Send if they look right." }, { type: "tool_use", id: "t1", name: "propose_lead_handoff", input: { name: "Sam Lee", email: "sam@example.com", company: "Acme Bakery", summary: "Interested in workflow automation for invoicing." } }], "tool_use");
     else if (/small business/i.test(last)) out = msg([{ type: "text", text: "Yes, YATI INC offers AI for small businesses:\n- Workflow automation\n- AI assistants and chatbots\n- Data insights and reporting\n- AI training for your team\n\nYou can read more here: https://yatinc.us/solutions/ai-for-small-business. What takes up most of your team's time?" }]);
-    else out = msg([{ type: "text", text: "YATI INC is a consulting and professional services firm. You can email info@yatinc.us or call +1 (650) 219-6114.\n\nWhich area are you most interested in?" }]);
+    else out = msg([{ type: "text", text: "YATI INC is a consulting and professional services firm. You can email info@yatinc.us.\n\nWhich area are you most interested in?" }]);
     res.writeHead(200, { "content-type": "application/json" });
     res.end(JSON.stringify(out));
   });

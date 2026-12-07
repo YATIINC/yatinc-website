@@ -45,7 +45,7 @@
   }
 
   /* ---------- turn plain text into safe DOM (no HTML from the server is ever trusted) ---------- */
-  var LINKS = /(https:\/\/(?:www\.)?yatinc\.us[^\s]*|info@yatinc\.us|\+1 \(650\) 219-6114)/g;
+  var LINKS = /(https:\/\/(?:www\.)?yatinc\.us[^\s]*|info@yatinc\.us)/g;
   function linkify(parent, text){
     text.split(LINKS).forEach(function(part, i){
       if (i % 2 === 0) { if (part) parent.appendChild(document.createTextNode(part)); return; }
@@ -55,8 +55,7 @@
       var a = document.createElement("a");
       a.textContent = part;
       if (part.indexOf("http") === 0) a.href = part;
-      else if (part.indexOf("@") > 0) a.href = "mailto:" + part;
-      else a.href = "tel:+16502196114";
+      else a.href = "mailto:" + part;
       parent.appendChild(a);
       if (trail) parent.appendChild(document.createTextNode(trail));
     });

@@ -118,10 +118,13 @@ Edit `index.html`. The homepage numbers (25+ years, 20+ clients, 98% satisfactio
 The **logo story** appears in two places on the home page (the "Read the story of our symbol" link under the logo in "Who we are", which leads to the "Why a beehive?" cards) and in `api/_lib/knowledge.md` (so the assistant can explain it). Change both together.
 
 ### Change the phone number, address or email
-Update it in **three** places in `index.html`: the visible contact section, the structured data near the top (`"telephone"`, `"address"`, `"email"`), and `privacy.html` (Contact us). Search for the old value to find them all:
-```bash
-git grep -n "219-6114"
-```
+No phone number is published at the moment (the old one was personal and was removed on 2026-12-07). To add a business number later, add it in **all** of these places and search for the old value of anything you change with `git grep -n "<old value>"`:
+- `index.html`: a new line in the contact section, and `"telephone"` in the structured data near the top;
+- `privacy.html` (Contact us);
+- `api/_lib/knowledge.md` (Contact details) and `design/chatbot/fact-sheet.md`;
+- `api/chat.js` (`CONTACT_FALLBACK`), and `chat.js` (`LINKS` and a `tel:` link) if you want it clickable in chat;
+- `test/run-tests.js` and `test/assistant-check.js`, which currently check that no phone number is given.
+The address and email live in the same files.
 
 ### Add a page
 1. Create the page and link `/styles.css` and the font preload, as `privacy.html` does.
@@ -151,7 +154,7 @@ The chat window answers visitor questions from `api/_lib/knowledge.md` and behav
 - **Change what it says it knows** (a new service, a confirmed number, a price policy): edit `api/_lib/knowledge.md`, and change the website text in the same change so both agree. Facts waiting for approval sit inside `<!-- -->` at the bottom of that file. Remove the markers to publish one. After any change, run `npm test`, then publish through staging and ask it the questions in `design/chatbot/assistant-instructions.md` section 9 (the test plan).
 - **Monthly check:** `npm run check:assistant` sends about 30 real questions (price, timeline, client names, guarantees, prompt-injection, identity, emergencies, Spanish, lead handoff) to `https://yatinc.us` and prints pass or FAIL for each. Use `npm run check:assistant -- <preview URL>` to test a change before it goes live (a protected preview needs `CHECK_COOKIE`, see the top of `test/assistant-check.js`). It uses the real model, so run it once, not repeatedly (the server allows 30 messages per visitor per hour). A FAIL means read the reply: wording varies, so either fix the instructions or loosen the rule in the script.
 - **Never let it state** prices, timelines, client names or guarantees unless you add the approved answer to the knowledge file first.
-- **Switch it off at once:** in Vercel, Settings, Environment Variables, add `CHAT_ENABLED` = `false` (Production) and redeploy. The window then tells visitors to email or call. Remove it to switch back on.
+- **Switch it off at once:** in Vercel, Settings, Environment Variables, add `CHAT_ENABLED` = `false` (Production) and redeploy. The window then tells visitors to email. Remove it to switch back on.
 - **Spending:** every message costs a small amount. Set and watch the **monthly spend limit** in the Anthropic Console. When the limit is reached the assistant shows the contact fallback until the next month or until you raise it. Check usage monthly.
 - **Replace the key** (leak, staff change): create a new key in the Anthropic Console, update `ANTHROPIC_API_KEY` in Vercel (mark it Sensitive, Production and Preview), redeploy, then delete the old key in the Console. Never put the key in the code, in a chat or in an email.
 - **Check it is alive:** open `https://yatinc.us/api/chat`. It should show `{"status":"ok","enabled":true,"configured":true}`. `configured:false` means the key is missing in Vercel.

@@ -30,7 +30,7 @@ const RATE_LIMIT = Number(process.env.CHAT_RATE_LIMIT) || 30;
 const RATE_WINDOW_MS = 60 * 60 * 1000;
 
 const CONTACT_FALLBACK =
-  "Sorry, the assistant isn't available right now. You can reach the team at info@yatinc.us or +1 (650) 219-6114.";
+  "Sorry, the assistant isn't available right now. You can reach the team at info@yatinc.us.";
 
 /* ---------- knowledge (loaded once per server instance) ---------- */
 

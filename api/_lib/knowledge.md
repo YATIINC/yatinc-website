@@ -12,7 +12,7 @@ This is everything you know. Nothing else about YATI INC is true for your purpos
 
 ## Contact details
 - Email: info@yatinc.us
-- Phone: +1 (650) 219-6114
+- Phone: none is published at the moment. If asked for a phone number, say the team is reached by email or the contact form, and do not give or guess any number.
 - Address: 25005 Blue Ravine Rd, Ste 110-261, Folsom, CA 95630
 - Website: https://yatinc.us
 - Contact form: the "Get in touch" form on the home page, https://yatinc.us/#contact

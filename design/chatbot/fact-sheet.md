@@ -31,7 +31,7 @@ Also on the site, **[CONFIRM]**: "premier consulting firm" and "seasoned consult
 ## 3. Contact details (from the site)
 
 - **Email:** info@yatinc.us
-- **Phone:** +1 (650) 219-6114
+- **Phone:** none published. The previous number was the owner's personal number and was removed on 2026-12-07. Add a business line for Yati later (see RUNBOOK, "Change the phone number, address or email")
 - **Address:** 25005 Blue Ravine Rd, Ste 110-261, Folsom, CA 95630
 - **Website:** https://yatinc.us
 - **Contact form:** the "Get in touch" form on the home page (name, email, optional company, message).
