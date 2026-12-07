@@ -17,6 +17,7 @@ This folder is for the team only. It is **not published** to the website (see `.
 | `screenshots/solutions-desktop.png`, `solutions-mobile.png` | The Solutions page as built on 2026-12-07 (draft until merged) | Reference |
 | `screenshots/solutions-ai-desktop.png`, `solutions-ai-mobile.png` | The AI detail page (`/solutions/ai`) as built on 2026-12-07 (draft until merged) | Reference |
 | `screenshots/solutions-ai-small-business-desktop.png`, `solutions-ai-small-business-mobile.png` | The AI for small business page (`/solutions/ai-for-small-business`) as built on 2026-12-07 (draft until merged) | Reference |
+| `screenshots/solutions-<service>-desktop.png` (5 files), `solutions-project-program-management-mobile.png` | The five other service pages as built on 2026-12-07 (draft until merged): project-program-management, organizational-change-management, professional-development, system-implementation, software-development | Reference |
 
 The screenshots are a snapshot. They are not updated automatically, so when the design changes in a visible way, replace them.
 
@@ -32,6 +33,8 @@ Three options were compared in `mockups/font-options.png`: (1) a serif for headi
 **Service detail pages:** `solutions/ai.html` is the template: breadcrumb, title and tagline, a wide banner, an Overview, "How we can help", related services and a closing call to action. The banner is an original hexagon-and-circuit drawing in the brand colors (inline SVG, a nod to the hive logo). **No third-party photos or text are used on any page**; all copy and graphics are original. If you add imagery, use only photos or illustrations the company owns or has licensed.
 
 **Statistics and "How we work" tabs** (on `/solutions/ai-for-small-business`): three stats with a honey rule above each number, a source link and an "as of" date under each; and a four-stage tabbed section (Assess and plan, Design and build, Insights and analytics, Deliver and adopt). Tabs work by click and keyboard, and all four stages are listed in order when JavaScript is off. Only third-party statistics from a named public source are used, and each is cited. The stage text only describes things the site already says YATI INC does.
+
+**Service pages** (`solutions/<service>.html`, one per service): same layout as the AI page, with a banner that is the same hexagon-and-circuit drawing flipped, mirrored or color-swapped so the pages do not look identical. Each page's wording comes from that service's text on the home page, and the "How we can help" cards only restate what that text already says.
 
 **Logo:** the hive artwork is in `logo.png` (icon only) and `logo-full.png` (icon with its own "YATI INC" lettering). The lettering inside `logo-full.png` is part of the artwork and is not Inter.
 
