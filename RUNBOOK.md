@@ -104,7 +104,7 @@ Keep `main` and `staging` identical after every publish.
 ## 4. Common tasks
 
 ### Change text, numbers or services
-Edit `index.html`. The homepage numbers (25+ years, 200+ clients, 98% satisfaction, 40+ industries) are typed in by hand. Keep them true, and review them each year.
+Edit `index.html`. The homepage numbers (25+ years, 20+ clients, 98% satisfaction, 20+ industries) are typed in by hand. Keep them true, and review them each year.
 
 ### Change the phone number, address or email
 Update it in **three** places in `index.html`: the visible contact section, the structured data near the top (`"telephone"`, `"address"`, `"email"`), and `privacy.html` (Contact us). Search for the old value to find them all:
