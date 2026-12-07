@@ -102,6 +102,7 @@ const ip = () => ({ "x-forwarded-for": "10.0.0." + ++ipCounter });
     assert.ok(s.includes("info@yatinc.us") && s.includes("+1 (650) 219-6114"), "contact details present");
     assert.ok(!s.includes("PENDING") && !s.includes("98%") && !s.includes("25+ years") && !s.includes("one business day") && !s.includes("Census"), "pending facts excluded");
     assert.ok(!/<!--/.test(s), "no comment markers");
+    assert.ok(s.includes("beehive") && s.includes("https://yatinc.us/#hive"), "logo story present");
   });
 
   await t("rejects bad conversations", async () => {

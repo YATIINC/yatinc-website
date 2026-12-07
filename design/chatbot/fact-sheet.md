@@ -101,6 +101,9 @@ Page addresses the assistant may link to:
 3. Insights and analytics: reports on sales, customer and operations data.
 4. Deliver and adopt: roll out so staff can use it from day one, with workshops and coaching, and support through the change.
 
+## 4b. The logo (added with the "Why a beehive?" section)
+The assistant can explain the logo: beehive (hard work, industry, teamwork, organization), golden-yellow (warmth, energy, optimism), tree branch (organic growth, stability, foundation), clean lettering (approachable, contemporary, straightforward). Live copy: `api/_lib/knowledge.md`. Link: https://yatinc.us/#hive
+
 ## 5. Optional context (not YATI INC data)
 
 The U.S. Census Bureau's Business Trends and Outlook Survey reported that 19.8% of US businesses used AI in the past two weeks as of May 3, 2026, and that fewer than 20% of firms with four or fewer employees reported using AI, compared with 37% of firms with 250 or more employees. The assistant may mention this only if asked about AI adoption, and must say it is Census Bureau data and give the source: https://census.gov/library/stories/2026/05/ai-use-businesses.html. Keep or remove: **[DECIDE]**.

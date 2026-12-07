@@ -137,17 +137,50 @@ section{padding:5.5rem 5%}
   align-items:center;margin-top:3rem;
 }
 .about-text p{font-size:1.0625rem;color:#4f4636;margin-bottom:1.1rem;line-height:1.75;max-width:65ch}
-.about-visual{
-  border-radius:20px;background:#fff;
-  border:1px solid var(--border);height:300px;
-  display:flex;align-items:center;justify-content:center;
-  position:relative;overflow:hidden;
+/* Annotated logo: numbered pins sit on the parts of the logo, and the numbered key explains each one */
+.logo-map{
+  margin:0;border-radius:20px;background:#fff;border:1px solid var(--border);
+  padding:1.5rem 1.5rem 1.25rem;position:relative;overflow:hidden;
 }
-.about-visual::before{
+.logo-map::before{
   content:'';position:absolute;inset:0;
-  background:radial-gradient(circle at 60% 40%, var(--honey-light) 0%, transparent 70%);
+  background:radial-gradient(circle at 60% 30%, var(--honey-light) 0%, transparent 70%);
 }
-.about-visual img{width:180px;height:auto;position:relative;z-index:1}
+.logo-map-art{position:relative;width:min(250px,70%);margin:0 auto}
+.logo-map-art img{display:block;width:100%;height:auto}
+.pin{
+  position:absolute;transform:translate(-50%,-50%);
+  width:26px;height:26px;border-radius:50%;
+  background:var(--olive);color:#fff;border:2px solid #fff;
+  box-shadow:0 2px 6px rgba(43,36,22,0.35);
+  font-size:0.8125rem;font-weight:700;line-height:22px;text-align:center;
+  pointer-events:none;
+}
+.logo-key{
+  position:relative;list-style:none;margin:1.25rem 0 0;padding:0;
+  display:grid;grid-template-columns:1fr 1fr;gap:0.75rem 1.25rem;counter-reset:key;
+}
+.logo-key li{counter-increment:key;display:grid;grid-template-columns:22px 1fr;column-gap:0.5rem;font-size:0.875rem;line-height:1.4;color:var(--warm-gray)}
+.logo-key li::before{
+  content:counter(key);width:22px;height:22px;border-radius:50%;
+  background:var(--olive);color:#fff;font-size:0.75rem;font-weight:700;line-height:22px;text-align:center;
+  grid-row:1 / span 2;margin-top:1px;
+}
+.logo-key strong{color:var(--olive);font-weight:600}
+.logo-more{position:relative;margin:1rem 0 0;font-size:0.9375rem}
+.logo-more a{font-weight:600;color:var(--olive);text-decoration:underline;text-decoration-color:var(--honey);text-underline-offset:4px}
+.logo-more a:hover{color:var(--olive-light)}
+
+/* WHY A BEEHIVE */
+#hive{background:var(--honey-light)}
+.hive-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:1.25rem;margin-top:3rem;
+}
+.hive-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.75rem}
+.hive-card .service-icon{background:var(--honey-light)}
+.hive-card h3{font-size:1.125rem;font-weight:600;line-height:1.35;color:var(--olive);margin-bottom:0.5rem}
+.hive-card p{font-size:0.9375rem;color:#5d5444;line-height:1.65}
 
 /* SERVICES */
 #services{background:#fff}
@@ -223,6 +256,9 @@ section{padding:5.5rem 5%}
   .about-grid,.contact-layout{grid-template-columns:1fr;gap:2rem}
   .stats-bar{gap:2rem}
 }
+@media(max-width:420px){
+  .logo-key{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -272,8 +308,54 @@ section{padding:5.5rem 5%}
         <p>Our team of seasoned consultants brings decades of experience across strategy, operations, technology, and organizational transformation. We don't just advise — we work alongside you to implement meaningful change.</p>
         <p>Whether you're a startup scaling fast or an established enterprise reinventing itself, YATI INC provides the clarity and execution support you need to succeed.</p>
       </div>
-      <div class="about-visual">
-        <img src="logo-full.png" alt="YATI INC" onerror="this.remove()"/>
+      <figure class="logo-map">
+        <div class="logo-map-art">
+          <img src="logo-full.png" width="648" height="800" alt="The YATI INC logo: a golden beehive hanging from a tree branch, with the name YATI INC in thin lettering below" onerror="this.remove()"/>
+          <span class="pin" style="left:82%;top:47%" aria-hidden="true">1</span>
+          <span class="pin" style="left:30%;top:7%" aria-hidden="true">2</span>
+          <span class="pin" style="left:28%;top:64%" aria-hidden="true">3</span>
+          <span class="pin" style="left:4%;top:94%" aria-hidden="true">4</span>
+        </div>
+        <figcaption>
+          <ol class="logo-key" aria-label="What the parts of the logo stand for">
+            <li><span><strong>The beehive</strong><br>Hard work, teamwork and organization</span></li>
+            <li><span><strong>The tree branch</strong><br>Organic growth and a strong foundation</span></li>
+            <li><span><strong>Golden-yellow</strong><br>Warmth, energy and optimism</span></li>
+            <li><span><strong>Clean lettering</strong><br>Approachable and straightforward</span></li>
+          </ol>
+          <p class="logo-more"><a href="#hive">Read the story of our symbol ↓</a></p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- WHY A BEEHIVE -->
+<section id="hive">
+  <div class="section-inner">
+    <div class="section-label">Our symbol</div>
+    <h2 class="section-title">Why a beehive?</h2>
+    <p class="section-sub">Our logo is more than decoration. Each part of it stands for something we care about.</p>
+    <div class="hive-grid">
+      <div class="hive-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="3" width="8" height="4" rx="2"/><rect x="4" y="10" width="16" height="4" rx="2"/><rect x="7" y="17" width="10" height="4" rx="2"/></svg></div>
+        <h3>Work together</h3>
+        <p>The beehive stands for hard work, industry, teamwork and organization. It suggests a collective effort where every part works together toward a shared goal, which is how we like to work alongside our clients.</p>
+      </div>
+      <div class="hive-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V11"/><path d="M12 11C12 7 9 4.5 4.5 4.5 4.5 9 7 11 12 11z"/><path d="M12 15c0-3.5 2.5-6 7.5-6 0 4.5-2.5 6-7.5 6z"/></svg></div>
+        <h3>Grow naturally</h3>
+        <p>The tree branch grounds the hive in nature. It symbolizes organic growth, stability and a strong foundation.</p>
+      </div>
+      <div class="hive-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+        <h3>Warmth and optimism</h3>
+        <p>The golden-yellow palette evokes warmth, energy and optimism, and the sweetness of success, much like honey.</p>
+      </div>
+      <div class="hive-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/></svg></div>
+        <h3>Clear and modern</h3>
+        <p>Thin, clean, sans-serif lettering gives the brand an approachable, contemporary and straightforward feel. We aim to speak the same way: plainly.</p>
       </div>
     </div>
   </div>

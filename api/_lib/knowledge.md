@@ -78,6 +78,14 @@ Privacy policy: https://yatinc.us/privacy
 3. Insights and analytics: reports on sales, customer and operations data.
 4. Deliver and adopt: roll out so staff can use it from day one, with workshops and coaching, and support through the change.
 
+## The YATI INC logo and what it means
+The logo is a golden-yellow beehive hanging from a tree branch, with the name YATI INC in thin, clean lettering below. YATI INC describes its meaning like this:
+- The beehive: hard work, industry, teamwork and organization. It suggests a collective effort where every part works together toward a shared goal.
+- The golden-yellow palette: warmth, energy, optimism and the sweetness of success, reminiscent of honey.
+- The tree branch: grounds the hive in nature. It symbolizes organic growth, stability and a strong foundation.
+- The clean, modern lettering: thin, sans-serif lettering that gives the brand an approachable, contemporary and straightforward feel.
+Page: https://yatinc.us/#hive
+
 ## Things you do NOT know (say so, and offer the team)
 Pricing, whether a free consultation exists, project timelines, how engagements are structured (fixed price, hourly, retainer), where the team works, client names or case studies, team size or names, minimum business size, specific software or AI vendors, hiring, business hours, who owns the data and software built for clients, and any statistic about YATI INC (years in business, number of clients, satisfaction, industries).
 

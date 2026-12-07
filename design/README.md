@@ -18,6 +18,7 @@ This folder is for the team only. It is **not published** to the website (see `.
 | `screenshots/solutions-ai-desktop.png`, `solutions-ai-mobile.png` | The AI detail page (`/solutions/ai`) as built on 2026-12-07 (draft until merged) | Reference |
 | `screenshots/solutions-ai-small-business-desktop.png`, `solutions-ai-small-business-mobile.png` | The AI for small business page (`/solutions/ai-for-small-business`) as built on 2026-12-07 (draft until merged) | Reference |
 | `screenshots/solutions-<service>-desktop.png` (5 files), `solutions-project-program-management-mobile.png` | The five other service pages as built on 2026-12-07 (draft until merged): project-program-management, organizational-change-management, professional-development, system-implementation, software-development | Reference |
+| `screenshots/home-about-logo-desktop.png`, `home-about-logo-mobile.png`, `home-why-beehive-desktop.png`, `home-why-beehive-mobile.png` | The annotated logo in "Who we are" and the "Why a beehive?" section, as built on 2026-12-07 (draft until merged) | Reference |
 | `chatbot/fact-sheet.md`, `chatbot/assistant-instructions.md` | The review drafts the website assistant was built from. The live copies are `api/_lib/knowledge.md` and `api/_lib/instructions.md` (see RUNBOOK). If you change one, change the other | Reference |
 | `screenshots/chatbot-widget-*.png` | The chat window: closed button on mobile, open on desktop, a conversation, the lead card, and mobile. Taken against a fake AI, so the wording of replies is only an example | Reference |
 
@@ -64,3 +65,5 @@ The link preview image must stay **1200×630** and should be under 300 KB.
 ## Adding new mockups
 
 Put new mockups in `mockups/` with a clear name and, if one decision replaces another, mark the older file as superseded in the table above rather than deleting it.
+
+**Logo story (2026-12-07).** The meaning of the logo is told in two ways on the home page: a numbered key beside the large logo (hive, branch, golden-yellow, clean lettering), and a "Why a beehive?" band of four cards (Work together, Grow naturally, Warmth and optimism, Clear and modern). The wording follows the brand's own symbolism notes. The icons and pins are original drawings, and the assistant has the same story in its knowledge file.
