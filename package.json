@@ -5,7 +5,8 @@
   "description": "YATI INC website. Static pages plus one serverless function (api/chat) for the website assistant.",
   "engines": { "node": "22.x" },
   "scripts": {
-    "test": "node test/run-tests.js"
+    "test": "node test/run-tests.js",
+    "check:assistant": "node test/assistant-check.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.18.0"

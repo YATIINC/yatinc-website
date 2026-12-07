@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Page not found — YATI INC</title>
+<meta name="description" content="We could not find that page. Head back to the YATI INC home page or get in touch."/>
+<meta name="robots" content="noindex"/>
+<link rel="icon" type="image/png" href="/favicon.png"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<meta name="theme-color" content="#3D4A1E"/>
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="stylesheet" href="/styles.css"/>
+<style>
+.nf{min-height:60vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:4rem 1.5rem;background:var(--cream)}
+.nf-inner{max-width:34rem}
+.nf-bee{width:84px;height:84px;margin:0 auto 1.25rem;display:block}
+.nf-code{font-size:0.85rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--honey-dark);margin-bottom:0.5rem}
+.nf h1{font-size:clamp(1.8rem,5vw,2.4rem);line-height:1.2;color:var(--olive);margin-bottom:0.9rem}
+.nf p{color:var(--warm-gray);line-height:1.65;margin-bottom:1.6rem}
+.nf-actions{display:flex;flex-wrap:wrap;gap:0.75rem;justify-content:center}
+.nf-actions a{display:inline-block;padding:0.7rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;font-size:0.95rem;transition:background 0.2s,transform 0.2s}
+.nf-primary{background:var(--olive);color:#fff}
+.nf-primary:hover{background:var(--olive-light);transform:translateY(-1px)}
+.nf-secondary{background:var(--honey-light);color:var(--olive);border:1px solid var(--border)}
+.nf-secondary:hover{background:var(--honey);transform:translateY(-1px)}
+</style>
+</head>
+<body>
+
+<header class="site-nav">
+  <a href="/" class="logo-wrap" aria-label="YATI INC home">
+    <img src="/logo.png" alt="" onerror="this.remove()"/>
+    <span class="logo-name">YATI INC</span>
+  </a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="/#about">About</a>
+    <a href="/#services">Services</a>
+    <a href="/solutions">Solutions</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+  <a href="/#contact" class="nav-cta">Get in touch</a>
+</header>
+
+<main class="nf">
+  <div class="nf-inner">
+    <img class="nf-bee" src="/bee.svg" alt=""/>
+    <div class="nf-code">Error 404</div>
+    <h1>This page has flown the hive</h1>
+    <p>The page you were looking for does not exist or has moved. Try the home page or our solutions, or tell us what you were after and we will point you the right way.</p>
+    <div class="nf-actions">
+      <a class="nf-primary" href="/">Back to home</a>
+      <a class="nf-secondary" href="/solutions">See our solutions</a>
+      <a class="nf-secondary" href="/#contact">Contact us</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-logo">
+    <img src="/logo.png" alt="" onerror="this.remove()"/>
+    <span>YATI INC</span>
+  </div>
+  <div>© <span id="year">2026</span> YATI INC. All rights reserved.</div>
+  <nav class="footer-links" aria-label="Footer">
+    <a href="/">Home</a>
+    <a href="/solutions">Solutions</a>
+    <a href="/#contact">Contact</a>
+    <a href="/privacy">Privacy</a>
+  </nav>
+</footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+<script src="/chat.js" defer></script>
+</body>
+</html>

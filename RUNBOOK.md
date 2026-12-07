@@ -49,13 +49,14 @@ Last reviewed: 2026-12-07. If something here is out of date, fix it in the same 
 | `api/chat.js` | The server function behind the chat window: checks each message, calls Claude, enforces limits. Does not store or log conversations |
 | `api/_lib/knowledge.md`, `api/_lib/instructions.md` | **What the assistant knows and how it behaves.** Edit these to change its answers. Text inside `<!-- -->` is ignored (used for facts waiting for approval) |
 | `package.json`, `package-lock.json` | Lists the one library the function uses (Anthropic's SDK). Vercel installs it on every deploy |
-| `test/` | Automated tests for the function (`npm test`) and a local preview with a fake AI (`node test/dev-server.js`). Not published |
+| `test/` | Automated tests for the function (`npm test`), a local preview with a fake AI (`node test/dev-server.js`), and the monthly check of the live assistant (`npm run check:assistant`, costs a little). Not published |
 | `styles.css` | Shared fonts, colors, top bar and footer, used by both pages |
 | `fonts/inter-latin.woff2` | The Inter font, hosted on our own site |
 | `logo.png`, `logo-full.png`, `favicon.png`, `apple-touch-icon.png` | Logo and icons |
 | `og-image.png` | Link preview image, exactly 1200×630 |
 | `robots.txt`, `sitemap.xml` | Search engine files |
-| `vercel.json` | Clean URLs (`/privacy`, `/solutions`, not `.html`) and font caching |
+| `vercel.json` | Clean URLs (`/privacy`, `/solutions`, not `.html`), font caching and security headers on every page (`X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy`). There is deliberately no `Content-Security-Policy`: a strict one would block the contact form and chat unless written and tested with care |
+| `404.html` | The "page not found" page. Vercel serves it with status 404 for any address that does not exist. It is not in the sitemap and is marked `noindex` |
 | `.vercelignore` | Keeps internal files (`design/`, `test/`, `RUNBOOK.md`, `README.md`) off the public site |
 | `design/` | Design source files, mockups and reference screenshots. Team only, not published. See [design/README.md](design/README.md) |
 
@@ -148,6 +149,7 @@ Edit `privacy.html` and change the "Last updated" date. If the site starts using
 The chat window answers visitor questions from `api/_lib/knowledge.md` and behaves as written in `api/_lib/instructions.md`. It can only chat. It can **propose** a lead, but nothing is emailed until the visitor presses Send on the card, and then it goes out through Web3Forms like the contact form.
 
 - **Change what it says it knows** (a new service, a confirmed number, a price policy): edit `api/_lib/knowledge.md`, and change the website text in the same change so both agree. Facts waiting for approval sit inside `<!-- -->` at the bottom of that file. Remove the markers to publish one. After any change, run `npm test`, then publish through staging and ask it the questions in `design/chatbot/assistant-instructions.md` section 9 (the test plan).
+- **Monthly check:** `npm run check:assistant` sends about 30 real questions (price, timeline, client names, guarantees, prompt-injection, identity, emergencies, Spanish, lead handoff) to `https://yatinc.us` and prints pass or FAIL for each. Use `npm run check:assistant -- <preview URL>` to test a change before it goes live (a protected preview needs `CHECK_COOKIE`, see the top of `test/assistant-check.js`). It uses the real model, so run it once, not repeatedly (the server allows 30 messages per visitor per hour). A FAIL means read the reply: wording varies, so either fix the instructions or loosen the rule in the script.
 - **Never let it state** prices, timelines, client names or guarantees unless you add the approved answer to the knowledge file first.
 - **Switch it off at once:** in Vercel, Settings, Environment Variables, add `CHAT_ENABLED` = `false` (Production) and redeploy. The window then tells visitors to email or call. Remove it to switch back on.
 - **Spending:** every message costs a small amount. Set and watch the **monthly spend limit** in the Anthropic Console. When the limit is reached the assistant shows the contact fallback until the next month or until you raise it. Check usage monthly.
@@ -234,6 +236,8 @@ Before changing nameservers, export the whole zone (Cloudflare **DNS → Records
 - [ ] Send an email to `info@yatinc.us` from an outside account and confirm it arrives.
 - [ ] Cloudflare: `yatinc.us` shows **Active**, and DNSSEC shows **Active**.
 - [ ] Search Console: no new errors under **Pages**.
+- [ ] Run `npm run check:assistant` (about 30 real questions, a few cents). Read any FAIL reply. See the assistant section in section 4.
+- [ ] Open a made-up address such as `https://yatinc.us/nope` and confirm the friendly 404 page shows.
 
 ### Quarterly
 - [ ] Check domain auto-renew and expiry dates in GoDaddy (section 10).

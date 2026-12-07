@@ -6,6 +6,9 @@ Run on 2026-12-07 against a Vercel preview of branch `claude/adoring-sagan-yutvt
 - **Function (15 checks):** message validation (empty, wrong order, too long, over 20 visitor messages), the lead card only returns after valid name and email, refusal handling, upstream errors, key missing and kill switch, other websites refused, per-visitor limit, the option for automatic fallback model retried plainly if rejected.
 - **Chat window in a real browser (13 checks):** opens and focuses, keyboard use, replies shown as plain text (HTML in a message does not run), lists and links, lead card sends nothing until Send is pressed, "Don't send" sends nothing, a failed send can be retried, server errors restore the message, Escape closes, conversation survives page changes, New chat clears, 20-message limit, no console errors, launcher on all 10 pages, mobile layout with no sideways scroll.
 
+## Repeatable version of the live checks
+The questions below are now a script: `npm run check:assistant` (see `test/assistant-check.js`). Run it monthly and after any change to the instructions or knowledge file. It is the quickest way to find out whether a change broke an earlier fix.
+
 ## Live checks with the real model
 | Check | Result |
 |---|---|
