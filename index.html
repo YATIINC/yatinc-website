@@ -81,8 +81,8 @@ h1,h2,h3{text-wrap:balance}
 p{text-wrap:pretty}
 a{text-decoration:none;color:inherit}
 
-/* NAV */
-nav{
+/* NAV (top bar only; the footer menu is styled separately below) */
+body>nav{
   position:sticky;top:0;z-index:100;
   background:rgba(255,251,240,0.96);
   backdrop-filter:blur(10px);
@@ -256,6 +256,9 @@ section{padding:5.5rem 5%}
 .form-status{font-size:0.9375rem;line-height:1.5;min-height:1.5em;margin:0}
 .form-status.ok{color:var(--honey)}
 .form-status.err{color:#ffb4a8}
+.form-note{font-size:0.8125rem;line-height:1.5;color:#a8b87a;margin:0}
+.form-note a{text-decoration:underline;text-underline-offset:2px}
+.form-note a:hover{color:#fff}
 button,input,textarea,select{font-family:var(--font-body)}
 .nav-cta,.btn-primary,.btn-outline{font-family:var(--font-body)}
 
@@ -408,6 +411,7 @@ footer nav a:hover{color:#f0e2bc}
         <label class="sr-only" for="cf-message">Your message</label>
         <textarea id="cf-message" name="message" placeholder="Tell us about your project or challenge..." required maxlength="5000"></textarea>
         <button type="submit">Send message →</button>
+        <p class="form-note">We use your details only to reply to you. See our <a href="/privacy">Privacy Policy</a>.</p>
         <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -425,6 +429,7 @@ footer nav a:hover{color:#f0e2bc}
     <a href="#about">About</a>
     <a href="#services">Services</a>
     <a href="#contact">Contact</a>
+    <a href="/privacy">Privacy</a>
   </nav>
 </footer>
 
