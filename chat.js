@@ -1,4 +1,4 @@
-/* YATI INC website assistant: the chat window.
+/* Yati, the YATI INC website assistant: the chat window.
    One <script src="/chat.js" defer> per page. Talks to /api/chat. No libraries.
    - The conversation lives in this browser tab only (sessionStorage) and is sent to /api/chat
      with each message. We do not store it on a server.
@@ -9,13 +9,13 @@
   if (window.__yatiChat) return;
   window.__yatiChat = true;
 
-  var NAME = "YATI Assistant";
+  var NAME = "Yati";
   var API = "/api/chat";
   var MAX_CHARS = 1000;
   var MAX_VISITOR_MESSAGES = 20;
   var STORE_KEY = "yati-chat-v1";
   var ACCESS_KEY = "48c22973-edb1-436c-96bb-6d875700bf59";  // Web3Forms access key, public by design (same as the contact form)
-  var INTRO = "Hi, I'm the YATI INC website assistant, an AI. I can answer questions about our services and help you get in touch with the team. What would you like to know?";
+  var INTRO = "Hi, I'm Yati, an AI assistant for YATI INC. I can answer questions about our services and help you get in touch with the team. What would you like to know?";
   var NOTE_SENT = "[The visitor sent this summary to the team using the Send button.]";
   var NOTE_CANCELLED = "[The visitor chose not to send this summary.]";
 
@@ -90,7 +90,7 @@
   // The YATI logo in a white circle, with a small chat-bubble badge so it still reads as "chat" on its own.
   launcher.innerHTML = '<span class="yc-logo"><img src="/logo.png" width="26" height="25" alt="" onerror="this.remove()"/></span>' +
     '<svg class="yc-bubble" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>';
-  var launcherText = el("span", "", "Ask our AI assistant");
+  var launcherText = el("span", "", "Chat with Yati (AI)");
   launcher.appendChild(launcherText);
 
   var panel = el("div", "yc-panel");
@@ -182,10 +182,20 @@
     return card;
   }
 
+  // A reply or the typing dots, with the little bee beside it. The bee is decoration (alt="").
+  function botRow(inner){
+    var row = el("div", "yc-botrow");
+    var bee = el("span", "yc-bee");
+    bee.innerHTML = '<img src="/bee.svg" width="22" height="22" alt="" onerror="this.remove()"/>';
+    row.appendChild(bee);
+    row.appendChild(inner);
+    return row;
+  }
+
   function renderItem(item){
     var node;
     if (item.kind === "me") { node = el("div", "yc-msg yc-me", item.text); }
-    else if (item.kind === "bot") { node = el("div", "yc-msg yc-bot"); renderText(node, item.text); }
+    else if (item.kind === "bot") { node = el("div", "yc-msg yc-bot"); renderText(node, item.text); node = botRow(node); }
     else if (item.kind === "note") { node = el("div", "yc-note"); renderText(node, item.text); }
     else { node = renderLead(item); }
     return node;
@@ -194,7 +204,7 @@
   function renderAll(){
     log.textContent = "";
     var intro = el("div", "yc-msg yc-bot"); renderText(intro, INTRO);
-    log.appendChild(intro);
+    log.appendChild(botRow(intro));
     items.forEach(function(it){ log.appendChild(renderItem(it)); });
     scrollTo(log, false);
     updateInput();
@@ -210,12 +220,13 @@
 
   var typing = null;
   function showTyping(){
-    typing = el("div", "yc-typing");
-    typing.setAttribute("role", "status");
-    typing.appendChild(document.createElement("span"));
-    typing.appendChild(document.createElement("span"));
-    typing.appendChild(document.createElement("span"));
-    typing.appendChild(el("small", "yc-sr", "The assistant is writing a reply"));
+    var dots = el("div", "yc-typing");
+    dots.setAttribute("role", "status");
+    dots.appendChild(document.createElement("span"));
+    dots.appendChild(document.createElement("span"));
+    dots.appendChild(document.createElement("span"));
+    dots.appendChild(el("small", "yc-sr", "Yati is writing a reply"));
+    typing = botRow(dots);
     log.appendChild(typing);
     scrollTo(typing, false);
   }
@@ -314,7 +325,7 @@
       body: JSON.stringify({
         access_key: ACCESS_KEY,
         subject: "New enquiry from the website AI assistant",
-        from_name: "YATI INC website assistant",
+        from_name: "Yati, the YATI INC website assistant",
         name: lead.name,
         email: lead.email,
         replyto: lead.email,

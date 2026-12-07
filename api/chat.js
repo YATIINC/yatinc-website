@@ -1,6 +1,6 @@
 "use strict";
 /*
-  YATI INC website assistant: serverless function (POST /api/chat).
+  Yati, the YATI INC website assistant: serverless function (POST /api/chat).
 
   - Stateless: the chat window sends the conversation each time. Nothing is stored or logged
     (we never log what visitors write).

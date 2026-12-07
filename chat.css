@@ -1,4 +1,4 @@
-/* YATI INC website assistant: chat window styles. Loaded by /chat.js. Uses the site's colour variables. */
+/* Yati, the YATI INC website assistant: chat window styles. Loaded by /chat.js. Uses the site's colour variables. */
 
 .yc-launcher{
   position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:1000;
@@ -42,11 +42,15 @@
 .yc-msg p+p,.yc-msg ul+p,.yc-msg p+ul{margin-top:0.5rem}
 .yc-msg ul{margin:0;padding-left:1.1rem}
 .yc-msg a{color:var(--olive);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.yc-botrow{align-self:flex-start;display:flex;align-items:flex-end;gap:0.45rem;max-width:94%}
+.yc-bee{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--border);display:flex;align-items:center;justify-content:center}
+.yc-bee img{width:22px;height:22px;display:block}
+.yc-botrow .yc-msg{max-width:none;min-width:0}
 .yc-bot{align-self:flex-start;background:var(--honey-light);border:1px solid var(--border);border-bottom-left-radius:4px}
 .yc-me{align-self:flex-end;background:var(--olive);color:#fff;border-bottom-right-radius:4px;white-space:pre-wrap}
 .yc-note{align-self:center;max-width:95%;text-align:center;font-size:0.8125rem;color:var(--warm-gray);line-height:1.45}
 .yc-note a{color:var(--olive);text-decoration:underline}
-.yc-typing{align-self:flex-start;color:var(--warm-gray);font-size:0.875rem;padding:0.25rem 0.5rem}
+.yc-typing{color:var(--warm-gray);font-size:0.875rem;padding:0.25rem 0.5rem}
 .yc-typing span{display:inline-block;width:6px;height:6px;margin-right:3px;border-radius:50%;background:var(--warm-gray);animation:yc-bounce 1.2s infinite ease-in-out}
 .yc-typing span:nth-child(2){animation-delay:.15s}
 .yc-typing span:nth-child(3){animation-delay:.3s}
@@ -92,6 +96,7 @@
   .yc-logo img{width:30px}
   .yc-bubble{display:block}
   .yc-msg{max-width:92%}
+  .yc-botrow{max-width:96%}
 }
 @media (prefers-reduced-motion:reduce){
   .yc-launcher{transition:none}

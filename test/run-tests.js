@@ -98,7 +98,7 @@ const ip = () => ({ "x-forwarded-for": "10.0.0." + ++ipCounter });
 
   await t("system prompt has instructions and facts, and no pending or unapproved facts", async () => {
     const s = handler._internals.systemText();
-    assert.ok(s.includes("You are an AI"), "instructions present");
+    assert.ok(s.includes("You are an AI") && s.includes("Your name is Yati"), "instructions present");
     assert.ok(s.includes("info@yatinc.us") && s.includes("+1 (650) 219-6114"), "contact details present");
     assert.ok(!s.includes("PENDING") && !s.includes("98%") && !s.includes("25+ years") && !s.includes("one business day") && !s.includes("Census"), "pending facts excluded");
     assert.ok(!/<!--/.test(s), "no comment markers");
