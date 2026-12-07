@@ -7,7 +7,56 @@
 <link rel="icon" type="image/png" href="favicon.png"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
 <meta name="description" content="YATI INC partners with organizations to deliver expert consulting, tailored solutions, and measurable results."/>
-<link rel="canonical" href="https://yatinc.us"/>
+<link rel="canonical" href="https://yatinc.us/"/>
+<meta name="theme-color" content="#3D4A1E"/>
+<meta name="robots" content="index,follow"/>
+
+<!-- Social sharing (Open Graph / Twitter) -->
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="YATI INC"/>
+<meta property="og:title" content="YATI INC — Consulting &amp; Professional Services"/>
+<meta property="og:description" content="YATI INC partners with organizations to deliver expert consulting, tailored solutions, and measurable results."/>
+<meta property="og:url" content="https://yatinc.us/"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="og:image" content="https://yatinc.us/logo-full.png"/>
+<meta property="og:image:width" content="648"/>
+<meta property="og:image:height" content="800"/>
+<meta property="og:image:alt" content="YATI INC logo"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="YATI INC — Consulting &amp; Professional Services"/>
+<meta name="twitter:description" content="YATI INC partners with organizations to deliver expert consulting, tailored solutions, and measurable results."/>
+<meta name="twitter:image" content="https://yatinc.us/logo-full.png"/>
+
+<!-- Structured data for search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "YATI INC",
+  "url": "https://yatinc.us/",
+  "logo": "https://yatinc.us/logo.png",
+  "image": "https://yatinc.us/logo-full.png",
+  "description": "YATI INC partners with organizations to deliver expert consulting, tailored solutions, and measurable results.",
+  "email": "info@yatinc.us",
+  "telephone": "+1-650-219-6114",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "25005 Blue Ravine Rd, Ste 110-261",
+    "addressLocality": "Folsom",
+    "addressRegion": "CA",
+    "postalCode": "95630",
+    "addressCountry": "US"
+  },
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Project & Program Management"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Organizational Change Management"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Professional Development"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "System Implementation"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Software Development"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Artificial Intelligence"}}
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet"/>
@@ -371,13 +420,18 @@ footer nav a:hover{color:#f0e2bc}
     <img src="logo.png" alt="" onerror="this.remove()"/>
     <span>YATI INC</span>
   </div>
-  <div>© 2025 YATI INC. All rights reserved.</div>
+  <div>© <span id="year">2026</span> YATI INC. All rights reserved.</div>
   <nav>
     <a href="#about">About</a>
     <a href="#services">Services</a>
     <a href="#contact">Contact</a>
   </nav>
 </footer>
+
+<script>
+/* Footer year stays current without yearly edits (the HTML default is the fallback). */
+(function(){ var y = document.getElementById("year"); if(y) y.textContent = new Date().getFullYear(); })();
+</script>
 
 <script>
 /* Contact form: sends each message by email through Web3Forms.
