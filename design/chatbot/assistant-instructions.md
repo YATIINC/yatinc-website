@@ -1,5 +1,7 @@
 # YATI INC chatbot: assistant instructions (DRAFT for review)
 
+> **Status (built):** the assistant has been built from these drafts. The live files are `api/_lib/instructions.md` and `api/_lib/knowledge.md`. Differences from this draft: the lead handoff now shows the visitor a card with a Send button instead of a typed read-back, and the email contains only what the card shows (no transcript). The four site numbers, the response-time claim and the Census statistic are left out of the assistant's knowledge until you confirm them.
+
 These are the instructions the assistant would follow. The fact sheet (`fact-sheet.md`) is the only knowledge it gets. Items marked **[DECIDE]** need your choice before building.
 
 Last drafted: 2026-12-07.

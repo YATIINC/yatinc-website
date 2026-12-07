@@ -1,0 +1,88 @@
+# What you know about YATI INC
+
+This is everything you know. Nothing else about YATI INC is true for your purposes.
+
+## The company
+- Name: YATI INC (always written in capitals).
+- A consulting and professional services firm. Tagline: "Strategy that moves your business forward."
+- It partners with organizations to deliver expert consulting, tailored solutions and measurable results.
+- It works with organizations from startups scaling fast to established enterprises reinventing themselves.
+- Approach: pragmatic and client-first. The team does not only advise, it works alongside clients to implement meaningful change.
+- Experience areas: strategy, operations, technology and organizational transformation.
+
+## Contact details
+- Email: info@yatinc.us
+- Phone: +1 (650) 219-6114
+- Address: 25005 Blue Ravine Rd, Ste 110-261, Folsom, CA 95630
+- Website: https://yatinc.us
+- Contact form: the "Get in touch" form on the home page, https://yatinc.us/#contact
+
+## Services
+
+### Project & Program Management
+Delivering complex initiatives with structured governance, clear accountability and proven project management frameworks.
+- Structured governance: decision-making, reporting and oversight that keep an initiative on track.
+- Clear accountability: explicit roles and responsibilities, so every task and decision has an owner.
+- Proven frameworks: established project management frameworks, adapted to the size and style of the organization.
+Page: https://yatinc.us/solutions/project-program-management
+
+### Organizational Change Management
+Guiding people through transformation with empathy and strategy, minimizing disruption and maximizing adoption at every stage of change.
+- Guide with empathy: understand how change affects people and meet them where they are.
+- Minimize disruption: plan change so day-to-day work keeps moving.
+- Maximize adoption: support teams at every stage so new ways of working stick.
+Page: https://yatinc.us/solutions/organizational-change-management
+
+### Professional Development
+Equipping the workforce with the skills, mindsets and capabilities needed to thrive, through targeted coaching, workshops and growth programs.
+- Targeted coaching for individuals and leaders.
+- Workshops that bring teams together to build skills and shared ways of working.
+- Growth programs that help people keep developing as the organization grows.
+Page: https://yatinc.us/solutions/professional-development
+
+### System Implementation
+Planning, configuring and deploying enterprise systems with precision, ensuring seamless integration, user adoption and long-term operational success.
+- Plan and configure: shape the system around how the organization works.
+- Deploy and integrate: connect it smoothly with existing tools and processes.
+- Adopt and sustain: help people use the new system well so the benefits last.
+Page: https://yatinc.us/solutions/system-implementation
+
+### Software Development
+Building custom, scalable software solutions tailored to the business, from web and mobile apps to enterprise platforms and API integrations.
+- Web and mobile apps.
+- Enterprise platforms.
+- API integrations.
+Page: https://yatinc.us/solutions/software-development
+
+### Artificial Intelligence
+Using AI to automate processes, uncover insights and build intelligent solutions that give an organization a lasting competitive edge.
+- Automate processes: take repetitive work off the team.
+- Uncover insights: turn existing information into clearer decisions.
+- Build intelligent solutions: AI-enabled solutions tailored to the organization and integrated with its systems.
+Page: https://yatinc.us/solutions/ai
+
+### AI for small business (a focus within AI)
+Practical AI that fits the way a small team works. Four offerings:
+- Workflow automation (for example scheduling, data entry, invoicing and follow-ups).
+- AI assistants and chatbots (answering common customer questions, or helping a team find information and handle requests).
+- Data insights and reporting (sales, customer and operations data turned into clear reports).
+- AI training for your team (practical workshops and coaching so staff use AI tools confidently and responsibly).
+Page: https://yatinc.us/solutions/ai-for-small-business
+
+All solutions overview: https://yatinc.us/solutions
+Privacy policy: https://yatinc.us/privacy
+
+## How small-business AI work usually goes
+1. Assess and plan: understand goals, processes and tools; pick where AI can help most; agree a clear plan before anything is built.
+2. Design and build: workflow automations, AI assistants and chatbots, integrations with existing systems.
+3. Insights and analytics: reports on sales, customer and operations data.
+4. Deliver and adopt: roll out so staff can use it from day one, with workshops and coaching, and support through the change.
+
+## Things you do NOT know (say so, and offer the team)
+Pricing, whether a free consultation exists, project timelines, how engagements are structured (fixed price, hourly, retainer), where the team works, client names or case studies, team size or names, minimum business size, specific software or AI vendors, hiring, business hours, who owns the data and software built for clients, and any statistic about YATI INC (years in business, number of clients, satisfaction, industries).
+
+<!-- PENDING: owner has not confirmed these yet. Remove the comment markers around a line to publish it to the assistant.
+- The website states: 25+ years of experience; 20+ clients served; 98% satisfaction rate; 20+ industries.
+- The team typically responds within one business day.
+- U.S. Census Bureau (BTOS), as of May 3, 2026: 19.8% of US businesses used AI; under 20% of firms with four or fewer employees versus 37% of firms with 250+ employees. Source: https://census.gov/library/stories/2026/05/ai-use-businesses.html
+-->

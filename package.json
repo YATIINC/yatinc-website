@@ -1,0 +1,13 @@
+{
+  "name": "yatinc-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "YATI INC website. Static pages plus one serverless function (api/chat) for the website assistant.",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "test": "node test/run-tests.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0"
+  }
+}

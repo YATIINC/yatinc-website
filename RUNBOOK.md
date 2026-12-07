@@ -30,6 +30,7 @@ Last reviewed: 2026-12-07. If something here is out of date, fix it in the same 
 | DNS for `yatiinc.com` | GoDaddy, points at Vercel, redirects to `yatinc.us` |
 | Email | Microsoft 365 mailbox, filtered by Proofpoint. `info@yatinc.us` is an alias |
 | Contact form | Web3Forms, sends an email for each message |
+| AI website assistant | Chat window on every page. Runs on a Vercel function (`api/chat`) that calls Claude (Anthropic). Key in Vercel as `ANTHROPIC_API_KEY`. See "The AI website assistant" in section 4 |
 | Search | Google Search Console, Domain property `yatinc.us` |
 
 **How it works.** The site is plain HTML and CSS with no build step. Pushing to `main` publishes the live site. Pushing to `staging` publishes the test site. Vercel does both automatically in about a minute.
@@ -44,13 +45,18 @@ Last reviewed: 2026-12-07. If something here is out of date, fix it in the same 
 | `solutions/<service>.html` (5 pages) | One page per other service: `project-program-management`, `organizational-change-management`, `professional-development`, `system-implementation`, `software-development`. Their wording repeats the Services text on the home page, so change them together |
 | `solutions/ai-for-small-business.html` | AI for small business page, served at `/solutions/ai-for-small-business`. Same template as the AI page |
 | `privacy.html` | Privacy policy, served at `/privacy` |
+| `chat.js`, `chat.css` | The chat window shown on every page (button bottom right). Plain JavaScript, no libraries |
+| `api/chat.js` | The server function behind the chat window: checks each message, calls Claude, enforces limits. Does not store or log conversations |
+| `api/_lib/knowledge.md`, `api/_lib/instructions.md` | **What the assistant knows and how it behaves.** Edit these to change its answers. Text inside `<!-- -->` is ignored (used for facts waiting for approval) |
+| `package.json`, `package-lock.json` | Lists the one library the function uses (Anthropic's SDK). Vercel installs it on every deploy |
+| `test/` | Automated tests for the function (`npm test`) and a local preview with a fake AI (`node test/dev-server.js`). Not published |
 | `styles.css` | Shared fonts, colors, top bar and footer, used by both pages |
 | `fonts/inter-latin.woff2` | The Inter font, hosted on our own site |
 | `logo.png`, `logo-full.png`, `favicon.png`, `apple-touch-icon.png` | Logo and icons |
 | `og-image.png` | Link preview image, exactly 1200×630 |
 | `robots.txt`, `sitemap.xml` | Search engine files |
 | `vercel.json` | Clean URLs (`/privacy`, `/solutions`, not `.html`) and font caching |
-| `.vercelignore` | Keeps internal files (`design/`, `RUNBOOK.md`, `README.md`) off the public site |
+| `.vercelignore` | Keeps internal files (`design/`, `test/`, `RUNBOOK.md`, `README.md`) off the public site |
 | `design/` | Design source files, mockups and reference screenshots. Team only, not published. See [design/README.md](design/README.md) |
 
 ---
@@ -66,6 +72,7 @@ Fill in the blanks. Every account below should have at least two people who can 
 | Vercel | Hosting and deployments | | |
 | GitHub (`YATIINC`) | Code | | |
 | Web3Forms | Contact form delivery | | |
+| Anthropic Console | AI assistant: API key, billing, monthly spend limit | | |
 | Google Search Console | Search reporting | | |
 | Microsoft 365 | Email | | |
 
@@ -133,7 +140,20 @@ The three figures on `/solutions/ai-for-small-business` are published by the U.S
 Everything used to design the site lives in `design/`: the share image source, the font comparison mockup, the superseded first share image, and reference screenshots of the home and privacy pages. It also records the design decisions (why Inter, the color list). When the design changes visibly, update the screenshots and the notes in `design/README.md` in the same change. The folder is excluded from publishing by `.vercelignore`, so nothing in it appears on the website.
 
 ### Update the privacy policy
-Edit `privacy.html` and change the "Last updated" date. If the site starts using cookies, analytics, ads or a new outside service, the policy must be updated **before** that goes live. Have a lawyer look at significant changes.
+Edit `privacy.html` and change the "Last updated" date. If the site starts using cookies, analytics, ads or a new outside service (the AI assistant already uses Anthropic and is covered), the policy must be updated **before** that goes live. Have a lawyer look at significant changes.
+
+### The AI website assistant
+The chat window answers visitor questions from `api/_lib/knowledge.md` and behaves as written in `api/_lib/instructions.md`. It can only chat. It can **propose** a lead, but nothing is emailed until the visitor presses Send on the card, and then it goes out through Web3Forms like the contact form.
+
+- **Change what it says it knows** (a new service, a confirmed number, a price policy): edit `api/_lib/knowledge.md`, and change the website text in the same change so both agree. Facts waiting for approval sit inside `<!-- -->` at the bottom of that file. Remove the markers to publish one. After any change, run `npm test`, then publish through staging and ask it the questions in `design/chatbot/assistant-instructions.md` section 9 (the test plan).
+- **Never let it state** prices, timelines, client names or guarantees unless you add the approved answer to the knowledge file first.
+- **Switch it off at once:** in Vercel, Settings, Environment Variables, add `CHAT_ENABLED` = `false` (Production) and redeploy. The window then tells visitors to email or call. Remove it to switch back on.
+- **Spending:** every message costs a small amount. Set and watch the **monthly spend limit** in the Anthropic Console. When the limit is reached the assistant shows the contact fallback until the next month or until you raise it. Check usage monthly.
+- **Replace the key** (leak, staff change): create a new key in the Anthropic Console, update `ANTHROPIC_API_KEY` in Vercel (mark it Sensitive, Production and Preview), redeploy, then delete the old key in the Console. Never put the key in the code, in a chat or in an email.
+- **Check it is alive:** open `https://yatinc.us/api/chat`. It should show `{"status":"ok","enabled":true,"configured":true}`. `configured:false` means the key is missing in Vercel.
+- **Model:** set in `api/chat.js` (`MODEL`, or the `CHAT_MODEL` setting in Vercel). Models are retired over time, so review it twice a year and run the test plan after any change.
+- **Privacy:** the policy section "Our AI website assistant" must stay true. If the function starts storing or logging conversations, update it first.
+- **Per-visitor limits:** the function limits each visitor per server instance. For a firm limit also add a Vercel Firewall rate-limit rule on `/api/chat` (Vercel, Firewall).
 
 ### Contact form
 - It posts to Web3Forms and emails each message to the address registered with the access key. The key is `ACCESS_KEY` in the script at the bottom of `index.html`. It is meant to be public.

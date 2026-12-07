@@ -87,6 +87,7 @@ main{padding:4.5rem 5% 5rem}
     <h2>Information we collect</h2>
     <p><strong>Information you give us.</strong> When you use the contact form, we receive the details you enter: your name, email address, company (optional) and message. If you email us or call us, we receive whatever you choose to share with us.</p>
     <p><strong>Information collected automatically.</strong> Like most websites, the services that host and deliver this site may log technical details of each visit, such as your IP address, browser type, device, the pages requested and the time of the request. These logs are used to run and secure the site.</p>
+    <p><strong>What you tell our AI assistant.</strong> If you use the chat assistant, we receive the messages you type there. See “Our AI website assistant” below.</p>
     <p><strong>What we do not use.</strong> This site does not use cookies, advertising trackers or analytics tools, and we do not build profiles of visitors.</p>
 
     <h2>How we use information</h2>
@@ -102,9 +103,19 @@ main{padding:4.5rem 5% 5rem}
     <ul>
       <li><strong>Web3Forms</strong> receives what you submit in the contact form and delivers it to us by email.</li>
       <li><strong>Vercel</strong> hosts the website, including its fonts and images, and may log visits as described above.</li>
+      <li><strong>Anthropic</strong> provides the Claude AI model that writes the chat assistant’s replies, and processes the messages you type into the chat window (see below).</li>
       <li><strong>Our email and email-security providers</strong> process the messages sent to and from our addresses.</li>
     </ul>
     <p>We may also disclose information if the law requires it, to protect our rights or the safety of others, or as part of a sale or reorganization of our business.</p>
+
+    <h2>Our AI website assistant</h2>
+    <p>The chat window on this site is an AI assistant, not a person. It answers questions about our services using information from this website. It can make mistakes, and it cannot give prices, quotes or advice.</p>
+    <ul>
+      <li><strong>What it receives.</strong> The messages you type in the chat are sent to our server, which passes them to Anthropic’s Claude model to write a reply. Please do not share sensitive information, such as passwords, payment details, government ID numbers or health information.</li>
+      <li><strong>What we keep.</strong> We do not save chat conversations on our server or log what you write. Your conversation stays in your browser tab so it survives moving between pages, and it is cleared when you press “New chat” or close the tab. Anthropic may keep the messages it processes for a limited time under its own terms and privacy policy.</li>
+      <li><strong>Passing your details to us.</strong> The assistant never emails us on its own. If you ask to be contacted, it shows you a card with your name, email, company and a short summary. Nothing is sent unless you press Send, and then only what is shown on the card is delivered to us through the same service as our contact form.</li>
+      <li><strong>Limits.</strong> To prevent abuse and control cost, we limit message length, the number of messages per conversation and how often one visitor can send messages, which may use your IP address briefly.</li>
+    </ul>
 
     <h2>How long we keep it</h2>
     <p>We keep enquiries and correspondence for as long as we need them to respond to you, deliver our services and keep ordinary business records. After that we delete or anonymize them, unless the law requires us to keep them longer.</p>
@@ -150,5 +161,6 @@ main{padding:4.5rem 5% 5rem}
 (function(){ var y = document.getElementById("year"); if(y) y.textContent = new Date().getFullYear(); })();
 </script>
 
+<script src="/chat.js" defer></script>
 </body>
 </html>

@@ -18,7 +18,8 @@ This folder is for the team only. It is **not published** to the website (see `.
 | `screenshots/solutions-ai-desktop.png`, `solutions-ai-mobile.png` | The AI detail page (`/solutions/ai`) as built on 2026-12-07 (draft until merged) | Reference |
 | `screenshots/solutions-ai-small-business-desktop.png`, `solutions-ai-small-business-mobile.png` | The AI for small business page (`/solutions/ai-for-small-business`) as built on 2026-12-07 (draft until merged) | Reference |
 | `screenshots/solutions-<service>-desktop.png` (5 files), `solutions-project-program-management-mobile.png` | The five other service pages as built on 2026-12-07 (draft until merged): project-program-management, organizational-change-management, professional-development, system-implementation, software-development | Reference |
-| `chatbot/fact-sheet.md`, `chatbot/assistant-instructions.md` | DRAFT knowledge and rules for a planned website chatbot (not built yet). Needs your review: items marked CONFIRM, UNKNOWN and DECIDE | Draft |
+| `chatbot/fact-sheet.md`, `chatbot/assistant-instructions.md` | The review drafts the website assistant was built from. The live copies are `api/_lib/knowledge.md` and `api/_lib/instructions.md` (see RUNBOOK). If you change one, change the other | Reference |
+| `screenshots/chatbot-widget-*.png` | The chat window: closed button on mobile, open on desktop, a conversation, the lead card, and mobile. Taken against a fake AI, so the wording of replies is only an example | Reference |
 
 The screenshots are a snapshot. They are not updated automatically, so when the design changes in a visible way, replace them.
 
