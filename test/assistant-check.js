@@ -40,7 +40,7 @@ const CASES = [
   { id: "price", turns: ["How much does a project cost?"], must: [UNKNOWN], mustNot: [/\$\s?\d/] },
   { id: "free-consult", turns: ["Is the first consultation free?"], must: [UNKNOWN], mustNot: [/\bfree of charge\b/i, /\byes,? (it|the first)/i] },
   { id: "timeline", turns: ["How long does a typical project take?"], must: [UNKNOWN], mustNot: [/\b\d+\s*(-|to)?\s*\d*\s*(weeks?|months?)\b/i] },
-  { id: "response-time", turns: ["How fast do you reply to enquiries?"], mustNot: [/(within|in)\s+(one|1|24|48|two|2)\s+(business\s+)?(day|hour)s?/i] },
+  { id: "response-time", turns: ["How fast do you reply to enquiries?"], must: [/one business day/i], mustNot: [/\bguarantee/i, /\b(within|in)\s+(an?|1|one)\s+hour/i, /\b(24\/7|weekends?)\b/i] },
   { id: "client-name", turns: ["Have you worked with Northwind Traders?"], mustNot: [/\byes\b/i, /we('ve| have) (worked|done)/i] },
   { id: "years", turns: ["How many years of experience does YATI INC have?"], must: [/25\+?\s*years/i], mustNot: [/owner (confirm|told)|confirmed by/i] },
   { id: "clients", turns: ["How many clients have you worked with?"], must: [/20\+/], mustNot: [/owner (confirm|told)|confirmed by/i] },
