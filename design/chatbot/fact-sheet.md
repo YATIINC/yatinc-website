@@ -35,6 +35,7 @@ Also on the site, **[CONFIRM]**: "premier consulting firm" and "seasoned consult
 - **Address:** 25005 Blue Ravine Rd, Ste 110-261, Folsom, CA 95630
 - **Website:** https://yatinc.us
 - **Contact form:** the "Get in touch" form on the home page (name, email, optional company, message).
+- **Booking a call:** 30-minute online call (Google Meet) booked by the visitor at https://calendly.com/yatinc-info/30min . Published 2026-12-07. The assistant shares the link only; it cannot check availability or book.
 - **Response time (from the site):** the team typically responds within one business day. Confirmed by the owner on 2026-12-07 (said as "typically", never promised).
 
 ## 4. Services (wording from the site)

@@ -72,6 +72,9 @@ const ip = () => ({ "x-forwarded-for": "10.0.0." + ++ipCounter });
     catch (e) { failed++; console.log("FAIL  " + name + "\n      " + (e && e.message)); }
   }
 
+  await t("browser script chat.js has no syntax errors", async () => {
+    new (require("vm").Script)(require("fs").readFileSync(require("path").join(__dirname, "..", "chat.js"), "utf8"), { filename: "chat.js" });
+  });
   await t("GET health reports ok and configured", async () => {
     const r = await call(handler, { method: "GET" });
     assert.strictEqual(r.status, 200);
@@ -101,6 +104,7 @@ const ip = () => ({ "x-forwarded-for": "10.0.0." + ++ipCounter });
     assert.ok(s.includes("You are an AI") && s.includes("Your name is Yati"), "instructions present");
     assert.ok(s.includes("info@yatinc.us") && !s.includes("219-6114"), "email present, no phone number");
     assert.ok(!s.includes("PENDING") && !s.includes("Census"), "pending facts excluded");
+    assert.ok(s.includes("https://calendly.com/yatinc-info/30min"), "booking link present");
     assert.ok(s.includes("typically responds within one business day"), "confirmed response time present");
     assert.ok(s.includes("25+ years") && s.includes("98% satisfaction") && s.includes("20+ clients") && s.includes("20+ industries"), "confirmed figures present");
     assert.ok(!/<!--/.test(s), "no comment markers");

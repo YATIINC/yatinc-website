@@ -202,7 +202,11 @@ section{padding:5.5rem 5%}
 .contact-info{color:#c8d8a0}
 .contact-info p{font-size:1rem;line-height:1.7;margin-bottom:1.5rem}
 .contact-detail{display:flex;align-items:center;gap:10px;margin-bottom:1rem;font-size:0.9375rem;color:#b8c88a}
-.ask-yati{display:inline-flex;text-align:left;align-items:center;gap:0.6rem;margin-top:0.75rem;padding:0.55rem 1rem 0.55rem 0.55rem;background:rgba(245,185,34,0.12);border:1px solid rgba(245,185,34,0.45);border-radius:999px;color:#fff;font:inherit;font-size:0.9375rem;font-weight:600;cursor:pointer;transition:background 0.2s,transform 0.2s}
+.contact-actions{display:flex;flex-wrap:wrap;align-items:center;gap:0.75rem;margin-top:0.75rem}
+.book-call{display:inline-block;padding:0.7rem 1.25rem;background:var(--honey);color:var(--bark);border-radius:999px;font-size:0.9375rem;font-weight:700;text-decoration:none;transition:background 0.2s,transform 0.2s}
+.book-call:hover{background:var(--honey-dark);transform:translateY(-1px)}
+.book-call:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ask-yati{display:inline-flex;text-align:left;align-items:center;gap:0.6rem;margin-top:0;padding:0.55rem 1rem 0.55rem 0.55rem;background:rgba(245,185,34,0.12);border:1px solid rgba(245,185,34,0.45);border-radius:999px;color:#fff;font:inherit;font-size:0.9375rem;font-weight:600;cursor:pointer;transition:background 0.2s,transform 0.2s}
 .ask-yati:hover{background:rgba(245,185,34,0.25);transform:translateY(-1px)}
 .ask-yati:focus-visible{outline:2px solid var(--honey);outline-offset:2px}
 .ask-yati img{width:28px;height:28px;padding:3px;background:#fff;border-radius:50%}
@@ -392,7 +396,10 @@ section{padding:5.5rem 5%}
           <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
           25005 Blue Ravine Rd, Ste 110-261, Folsom, CA 95630
         </div>
-        <button type="button" class="ask-yati" data-open-chat hidden><img src="/bee.svg" alt="" width="28" height="28"/>Prefer to chat? Ask Yati (AI)</button>
+        <div class="contact-actions">
+          <a class="book-call" href="https://calendly.com/yatinc-info/30min" target="_blank" rel="noopener">Book a 30-minute call</a>
+          <button type="button" class="ask-yati" data-open-chat hidden><img src="/bee.svg" alt="" width="28" height="28"/>Prefer to chat? Ask Yati (AI)</button>
+        </div>
       </div>
       <form class="contact-form" id="contact-form" novalidate>
         <input type="hidden" name="subject" value="New message from the yatinc.us contact form"/>

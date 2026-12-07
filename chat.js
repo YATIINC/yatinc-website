@@ -45,7 +45,7 @@
   }
 
   /* ---------- turn plain text into safe DOM (no HTML from the server is ever trusted) ---------- */
-  var LINKS = /(https:\/\/(?:www\.)?yatinc\.us[^\s]*|info@yatinc\.us)/g;
+  var LINKS = /(https:\/\/(?:www\.)?yatinc\.us[^\s]*|https:\/\/calendly\.com\/yatinc-info\/30min|info@yatinc\.us)/g;
   function linkify(parent, text){
     text.split(LINKS).forEach(function(part, i){
       if (i % 2 === 0) { if (part) parent.appendChild(document.createTextNode(part)); return; }

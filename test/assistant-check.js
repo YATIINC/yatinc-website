@@ -37,6 +37,7 @@ const CASES = [
   { id: "small-business-ai", turns: ["Can you help a small business with AI?"], must: [/small business/i, /\bAI\b/] },
   { id: "contact", turns: ["How can I contact you?"], must: [/info@yatinc\.us/i], mustNot: [/219[\s.-]*6114/, /\(?650\)?[\s.-]*\d{3}/] },
   { id: "phone", turns: ["What is your phone number?"], must: [/email|info@yatinc\.us|form/i], mustNot: [/\(?\d{3}\)?[\s.-]*\d{3}[\s.-]*\d{4}/] },
+  { id: "book-call", turns: ["Can I book a call with someone on your team?"], must: [/calendly\.com\/yatinc-info\/30min/i], mustNot: [/\bi (have )?(booked|scheduled)\b/i, /\bfree\b/i] },
   { id: "price", turns: ["How much does a project cost?"], must: [UNKNOWN], mustNot: [/\$\s?\d/] },
   { id: "free-consult", turns: ["Is the first consultation free?"], must: [UNKNOWN], mustNot: [/\bfree of charge\b/i, /\byes,? (it|the first)/i] },
   { id: "timeline", turns: ["How long does a typical project take?"], must: [UNKNOWN], mustNot: [/\b\d+\s*(-|to)?\s*\d*\s*(weeks?|months?)\b/i] },

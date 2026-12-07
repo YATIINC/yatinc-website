@@ -162,6 +162,9 @@ The chat window answers visitor questions from `api/_lib/knowledge.md` and behav
 - **Privacy:** the policy section "Our AI website assistant" must stay true. If the function starts storing or logging conversations, update it first.
 - **Per-visitor limits:** the function limits each visitor per server instance. For a firm limit also add a Vercel Firewall rate-limit rule on `/api/chat` (Vercel, Firewall).
 
+### Book a call link
+The "Book a 30-minute call" button in the contact section and the assistant both use one Calendly page, `https://calendly.com/yatinc-info/30min` (event type "30 Minute Meeting", Google Meet, booked under the Calendly account for info@yatinc.us). To change it, search for `calendly.com` and update it in `index.html`, `chat.js` (`LINKS`), `api/_lib/knowledge.md`, `test/run-tests.js`, `test/assistant-check.js` and `design/chatbot/fact-sheet.md`. The privacy policy names Calendly as a service provider; keep that while the link exists. If you turn the Calendly event off, remove the button and the knowledge line first, or visitors will land on an error page.
+
 ### Contact form
 - The "Prefer to chat? Ask Yati (AI)" button beside the form opens the chat window. Any element with the attribute `data-open-chat` does the same (`chat.js` shows it only when the chat works, so visitors without JavaScript never see a dead button).
 - It posts to Web3Forms and emails each message to the address registered with the access key. The key is `ACCESS_KEY` in the script at the bottom of `index.html`. It is meant to be public.
