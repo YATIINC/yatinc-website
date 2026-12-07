@@ -17,53 +17,9 @@
 <meta property="og:image" content="https://yatinc.us/og-image.png"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet"/>
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="stylesheet" href="/styles.css"/>
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --honey:#F5B922;
-  --honey-dark:#D4960A;
-  --honey-light:#FDF3D0;
-  --olive:#3D4A1E;
-  --olive-light:#5A6B2A;
-  --cream:#FFFBF0;
-  --bark:#2B2416;
-  --warm-gray:#7A7060;
-  --border:#EDE4C8;
-  --font-heading:'Source Serif 4',Georgia,'Times New Roman',serif;
-  --font-body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-}
-html{scroll-behavior:smooth}
-body{font-family:var(--font-body);font-size:1rem;color:var(--bark);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;-webkit-text-size-adjust:100%}
-h1,h2,h3{text-wrap:balance}
-p{text-wrap:pretty}
-a{text-decoration:none;color:inherit}
-
-/* NAV */
-.site-nav{
-  position:sticky;top:0;z-index:100;
-  background:rgba(255,251,240,0.96);
-  backdrop-filter:blur(10px);
-  border-bottom:1px solid var(--border);
-  padding:0 5%;
-  display:flex;align-items:center;justify-content:space-between;
-  height:68px;
-}
-.logo-wrap{display:flex;align-items:center;gap:10px}
-.logo-wrap img{height:40px;width:auto;object-fit:contain}
-.logo-name{font-family:var(--font-heading);font-size:1.3rem;font-weight:600;color:var(--olive);letter-spacing:0.01em}
-.nav-links{display:flex;gap:2rem;font-size:0.9375rem;color:var(--warm-gray);font-weight:500}
-.nav-links a{transition:color 0.2s}
-.nav-links a:hover{color:var(--olive)}
-.nav-cta{
-  background:var(--olive);color:#fff;
-  padding:0.5rem 1.4rem;border-radius:100px;
-  font-size:0.85rem;font-weight:600;
-  transition:background 0.2s,transform 0.15s;
-}
-.nav-cta:hover{background:var(--olive-light);transform:translateY(-1px)}
 
 /* PAGE */
 main{padding:4.5rem 5% 5rem}
@@ -75,15 +31,15 @@ main{padding:4.5rem 5% 5rem}
 }
 .section-label::before{content:'';width:20px;height:2px;background:var(--honey);display:block}
 .doc h1{
-  font-family:var(--font-heading);font-weight:600;
-  font-size:clamp(2rem,4.5vw,3rem);line-height:1.15;color:var(--olive);
-  letter-spacing:-0.01em;margin-bottom:0.75rem;
+  font-weight:700;
+  font-size:clamp(2rem,4.5vw,2.75rem);line-height:1.12;color:var(--olive);
+  letter-spacing:-0.03em;margin-bottom:0.75rem;
 }
 .updated{color:var(--warm-gray);font-size:0.9375rem;margin-bottom:2.5rem}
 .doc h2{
-  font-family:var(--font-heading);font-weight:600;
-  font-size:1.5rem;line-height:1.25;color:var(--olive);
-  margin:2.5rem 0 0.75rem;
+  font-weight:700;
+  font-size:1.375rem;line-height:1.25;color:var(--olive);
+  letter-spacing:-0.015em;margin:2.5rem 0 0.75rem;
 }
 .doc p,.doc li{font-size:1.0625rem;color:#4f4636;line-height:1.75}
 .doc p{margin-bottom:1rem;max-width:68ch}
@@ -98,23 +54,9 @@ main{padding:4.5rem 5% 5rem}
 }
 .contact-box p{margin:0.15rem 0}
 
-/* FOOTER */
-footer{
-  background:#2B2416;border-top:1px solid rgba(255,255,255,0.06);
-  padding:1.5rem 5%;
-  display:flex;justify-content:space-between;align-items:center;
-  flex-wrap:wrap;gap:1rem;font-size:0.875rem;color:#a89a7c;
-}
-.footer-logo{display:flex;align-items:center;gap:8px}
-.footer-logo img{height:28px;width:auto}
-.footer-logo span{font-family:var(--font-heading);font-weight:600;color:#d8c8a0;font-size:1.05rem}
-.footer-links a{color:#a89a7c;margin-left:1.5rem;transition:color 0.2s}
-.footer-links a:hover{color:#f0e2bc}
 
 @media(max-width:640px){
-  .nav-links{display:none}
   main{padding:3rem 5% 4rem}
-  .footer-links a{margin-left:0;margin-right:1.25rem}
 }
 </style>
 </head>
@@ -125,11 +67,11 @@ footer{
     <img src="logo.png" alt="" onerror="this.remove()"/>
     <span class="logo-name">YATI INC</span>
   </a>
-  <div class="nav-links">
+  <nav class="nav-links" aria-label="Main">
     <a href="/#about">About</a>
     <a href="/#services">Services</a>
     <a href="/#contact">Contact</a>
-  </div>
+  </nav>
   <a href="/#contact" class="nav-cta">Get in touch</a>
 </header>
 
@@ -158,8 +100,7 @@ footer{
     <p>We do not sell your personal information, and we do not share it for advertising. We use a small number of service providers who handle information on our behalf:</p>
     <ul>
       <li><strong>Web3Forms</strong> receives what you submit in the contact form and delivers it to us by email.</li>
-      <li><strong>Vercel</strong> hosts the website and may log visits as described above.</li>
-      <li><strong>Google Fonts</strong> supplies the typefaces used on this site. Your browser requests the fonts from Google, which means Google receives your IP address.</li>
+      <li><strong>Vercel</strong> hosts the website, including its fonts and images, and may log visits as described above.</li>
       <li><strong>Our email and email-security providers</strong> process the messages sent to and from our addresses.</li>
     </ul>
     <p>We may also disclose information if the law requires it, to protect our rights or the safety of others, or as part of a sale or reorganization of our business.</p>
@@ -196,11 +137,11 @@ footer{
     <span>YATI INC</span>
   </div>
   <div>© <span id="year">2026</span> YATI INC. All rights reserved.</div>
-  <div class="footer-links">
+  <nav class="footer-links" aria-label="Footer">
     <a href="/">Home</a>
     <a href="/#contact">Contact</a>
     <a href="/privacy" aria-current="page">Privacy</a>
-  </div>
+  </nav>
 </footer>
 
 <script>
