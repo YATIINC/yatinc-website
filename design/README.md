@@ -14,6 +14,7 @@ This folder is for the team only. It is **not published** to the website (see `.
 | `mockups/share-image-v1-serif.png` | First version of the share image (serif headings) | **Superseded** by the Inter version |
 | `screenshots/home-desktop.png`, `home-mobile.png` | The home page as published on 2026-12-07 | Reference |
 | `screenshots/privacy-desktop.png`, `privacy-mobile.png` | The privacy page as published on 2026-12-07 | Reference |
+| `screenshots/solutions-desktop.png`, `solutions-mobile.png` | The Solutions page as built on 2026-12-07 (draft until merged) | Reference |
 
 The screenshots are a snapshot. They are not updated automatically, so when the design changes in a visible way, replace them.
 
@@ -23,6 +24,8 @@ The screenshots are a snapshot. They are not updated automatically, so when the 
 Three options were compared in `mockups/font-options.png`: (1) a serif for headings with Inter for body, as the site first launched; (2) the same serif with a steadier cut; (3) Inter only. Inter only was chosen because it looks more modern and tech-forward, matches the clean lettering of the logo better, and is simpler, with one font and nothing to mismatch. The font file is hosted on our own site (`fonts/inter-latin.woff2`), so no visitor data goes to Google.
 
 **Colors** (defined in `styles.css`): honey `#F5B922` and dark honey `#D4960A` for accents, olive `#3D4A1E` for headings and buttons, cream `#FFFBF0` for the page background, bark `#2B2416` for text, warm gray `#7A7060` for secondary text.
+
+**Solutions page:** a banner-style hero, a short intro beside a decorative collage (drawn in CSS, not real product screens), and the six services grouped as "Deliver and change" and "Technology". The offering text is the same as the Services section on the home page.
 
 **Logo:** the hive artwork is in `logo.png` (icon only) and `logo-full.png` (icon with its own "YATI INC" lettering). The lettering inside `logo-full.png` is part of the artwork and is not Inter.
 

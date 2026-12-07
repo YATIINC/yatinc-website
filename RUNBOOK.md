@@ -39,13 +39,14 @@ Last reviewed: 2026-12-07. If something here is out of date, fix it in the same 
 | File | Purpose |
 |---|---|
 | `index.html` | The home page (all sections, the contact form script, search data) |
+| `solutions.html` | Solutions catalog page, served at `/solutions`. Its offering cards repeat the Services text on the home page, so change both together |
 | `privacy.html` | Privacy policy, served at `/privacy` |
 | `styles.css` | Shared fonts, colors, top bar and footer, used by both pages |
 | `fonts/inter-latin.woff2` | The Inter font, hosted on our own site |
 | `logo.png`, `logo-full.png`, `favicon.png`, `apple-touch-icon.png` | Logo and icons |
 | `og-image.png` | Link preview image, exactly 1200×630 |
 | `robots.txt`, `sitemap.xml` | Search engine files |
-| `vercel.json` | Clean URLs (`/privacy`, not `/privacy.html`) and font caching |
+| `vercel.json` | Clean URLs (`/privacy`, `/solutions`, not `.html`) and font caching |
 | `.vercelignore` | Keeps internal files (`design/`, `RUNBOOK.md`, `README.md`) off the public site |
 | `design/` | Design source files, mockups and reference screenshots. Team only, not published. See [design/README.md](design/README.md) |
 
