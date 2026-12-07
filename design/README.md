@@ -31,6 +31,8 @@ Three options were compared in `mockups/font-options.png`: (1) a serif for headi
 
 **Service detail pages:** `solutions/ai.html` is the template: breadcrumb, title and tagline, a wide banner, an Overview, "How we can help", related services and a closing call to action. The banner is an original hexagon-and-circuit drawing in the brand colors (inline SVG, a nod to the hive logo). **No third-party photos or text are used on any page**; all copy and graphics are original. If you add imagery, use only photos or illustrations the company owns or has licensed.
 
+**Statistics and "How we work" tabs** (on `/solutions/ai-for-small-business`): three stats with a honey rule above each number, a source link and an "as of" date under each; and a four-stage tabbed section (Assess and plan, Design and build, Insights and analytics, Deliver and adopt). Tabs work by click and keyboard, and all four stages are listed in order when JavaScript is off. Only third-party statistics from a named public source are used, and each is cited. The stage text only describes things the site already says YATI INC does.
+
 **Logo:** the hive artwork is in `logo.png` (icon only) and `logo-full.png` (icon with its own "YATI INC" lettering). The lettering inside `logo-full.png` is part of the artwork and is not Inter.
 
 ## Changing the share image

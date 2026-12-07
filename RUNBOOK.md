@@ -125,6 +125,9 @@ Edit `styles.css`. The whole site uses one typeface (Inter), and colors are the 
 ### Change the share image
 The image must stay **1200×630**, ideally under 300 KB, and keep the name `og-image.png`. Its source is `design/og-image/og-image.html`: edit that, render it and shrink it by following [design/README.md](design/README.md). Platforms cache previews, so after publishing, use the Facebook Sharing Debugger (`developers.facebook.com/tools/debug`, **Scrape Again**) and the LinkedIn Post Inspector (`linkedin.com/post-inspector`).
 
+### Update the statistics on the small business page
+The three figures on `/solutions/ai-for-small-business` are published by the U.S. Census Bureau (Business Trends and Outlook Survey), not by YATI INC. Each shows its source link and "as of" date. Review them at least twice a year: open the Census link, find the latest figures, and change the numbers, dates and the "Last reviewed" date together. Do not mix in figures from other surveys (they measure "using AI" differently), and do not quote anyone else's numbers without checking the original page.
+
 ### Design assets and mockups
 Everything used to design the site lives in `design/`: the share image source, the font comparison mockup, the superseded first share image, and reference screenshots of the home and privacy pages. It also records the design decisions (why Inter, the color list). When the design changes visibly, update the screenshots and the notes in `design/README.md` in the same change. The folder is excluded from publishing by `.vercelignore`, so nothing in it appears on the website.
 

@@ -54,6 +54,40 @@ section{padding:4.5rem 5%}
 .help h3{font-size:1.125rem;font-weight:600;color:var(--olive);margin-bottom:0.5rem;line-height:1.35}
 .help p{font-size:0.9375rem;color:var(--warm-gray);line-height:1.65}
 
+/* STATS */
+#stats{background:var(--cream)}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem;margin-top:2.25rem}
+.stat-card{border-top:3px solid var(--honey);padding-top:1.25rem}
+.stat-big{font-size:clamp(2.5rem,5vw,3.25rem);font-weight:700;letter-spacing:-0.03em;line-height:1;color:var(--olive);font-variant-numeric:lining-nums tabular-nums;margin-bottom:0.75rem}
+.stat-text{font-size:1.0625rem;color:#4f4636;line-height:1.55;margin-bottom:0.9rem}
+.stat-src{font-size:0.8125rem;color:var(--warm-gray);line-height:1.55}
+.stat-src a{text-decoration:underline;text-decoration-color:var(--honey);text-underline-offset:3px}
+.stat-src a:hover{color:var(--olive)}
+.stat-note{font-size:0.8125rem;color:var(--warm-gray);line-height:1.6;max-width:70ch;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--border)}
+
+/* HOW WE WORK (tabs) */
+#work{background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.tabs{display:grid;grid-template-columns:minmax(200px,1fr) 2fr;gap:2.5rem;margin-top:2.25rem;align-items:start}
+.tab-list{display:flex;flex-direction:column;gap:0.35rem}
+.tab-list button{
+  appearance:none;border:0;background:transparent;text-align:left;cursor:pointer;
+  font-family:var(--font-body);font-size:1rem;font-weight:500;color:var(--bark);
+  padding:0.95rem 1.25rem;border-radius:10px;border-left:4px solid transparent;
+  transition:background 0.15s,color 0.15s;
+}
+.tab-list button:hover{background:var(--cream)}
+.tab-list button[aria-selected="true"]{background:var(--honey);color:var(--olive);font-weight:600;border-left-color:var(--olive)}
+.tab-list button:focus-visible{outline:3px solid var(--olive);outline-offset:2px}
+.tab-panel h3{font-size:1.5rem;font-weight:700;color:var(--olive);letter-spacing:-0.02em;margin-bottom:0.75rem;line-height:1.2}
+.tab-panel>p{font-size:1.0625rem;color:#4f4636;line-height:1.7;margin-bottom:1rem;max-width:60ch}
+.tab-panel ul{margin:0 0 0 1.25rem;max-width:60ch}
+.tab-panel li{font-size:1.0625rem;color:#4f4636;line-height:1.65;margin-bottom:0.6rem}
+.tab-panel li::marker{color:var(--honey-dark)}
+/* Without JavaScript every stage is shown one after another. */
+.tabs:not(.js) .tab-list{display:none}
+.tabs:not(.js){grid-template-columns:1fr}
+.tabs:not(.js) .tab-panel{margin-bottom:2rem}
+
 /* RELATED */
 .related{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.25rem}
 .related a{font-weight:600;color:var(--olive);text-decoration:underline;text-decoration-color:var(--honey);text-underline-offset:4px}
@@ -71,6 +105,12 @@ section{padding:4.5rem 5%}
 }
 .btn-primary:hover{background:#ffcc44;transform:translateY(-2px)}
 
+@media(max-width:760px){
+  .tabs{grid-template-columns:1fr;gap:1.5rem}
+  .tab-list{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem}
+  .tab-list button{padding:0.8rem 0.9rem;font-size:0.9375rem;background:var(--cream);border-left-width:0}
+  .tab-list button[aria-selected="true"]{background:var(--honey)}
+}
 @media(max-width:640px){
   .page-head{padding-top:2rem}
   section{padding:3.5rem 5%}
@@ -171,6 +211,84 @@ section{padding:4.5rem 5%}
   </div>
 </section>
 
+<section id="stats">
+  <div class="section-inner">
+    <h2 class="section-title">Where US businesses stand with AI</h2>
+    <p class="section-sub">Most businesses are still at the start, and the smallest are furthest behind. That gap is where practical help makes a difference.</p>
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-big">19.8%</div>
+        <p class="stat-text">of US businesses reported using AI in the past two weeks.</p>
+        <p class="stat-src"><strong>Source:</strong> <a href="https://census.gov/library/stories/2026/05/ai-use-businesses.html" target="_blank" rel="noopener">U.S. Census Bureau, Business Trends and Outlook Survey</a>, as of May 3, 2026</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-big">&lt;20%</div>
+        <p class="stat-text">of firms with four or fewer employees reported using AI.</p>
+        <p class="stat-src"><strong>Source:</strong> <a href="https://census.gov/library/stories/2026/05/ai-use-businesses.html" target="_blank" rel="noopener">U.S. Census Bureau, Business Trends and Outlook Survey</a>, December 14, 2025 to May 3, 2026</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-big">37%</div>
+        <p class="stat-text">of firms with 250 or more employees reported using AI.</p>
+        <p class="stat-src"><strong>Source:</strong> <a href="https://census.gov/library/stories/2026/05/ai-use-businesses.html" target="_blank" rel="noopener">U.S. Census Bureau, Business Trends and Outlook Survey</a>, period ending May 3, 2026</p>
+      </div>
+    </div>
+    <p class="stat-note">These figures are published by the U.S. Census Bureau and are not YATI INC data. They come from a survey that asks whether a business used AI in any of its business functions. The Census Bureau changed this question in November 2025 and describes the current survey supplement as experimental, so the figures should not be compared with earlier years. Last reviewed December 7, 2026.</p>
+  </div>
+</section>
+
+<section id="work">
+  <div class="section-inner">
+    <h2 class="section-title">How we work with you</h2>
+    <p class="section-sub">Four stages, from the first conversation to a solution your team actually uses.</p>
+    <div class="tabs" data-tabs>
+      <div class="tab-list" role="tablist" aria-label="How we work with you">
+        <button type="button" role="tab" id="tab-assess" aria-controls="panel-assess" aria-selected="true">Assess and plan</button>
+        <button type="button" role="tab" id="tab-build" aria-controls="panel-build" aria-selected="false" tabindex="-1">Design and build</button>
+        <button type="button" role="tab" id="tab-insights" aria-controls="panel-insights" aria-selected="false" tabindex="-1">Insights and analytics</button>
+        <button type="button" role="tab" id="tab-deliver" aria-controls="panel-deliver" aria-selected="false" tabindex="-1">Deliver and adopt</button>
+      </div>
+      <div class="tab-panels">
+        <div class="tab-panel" role="tabpanel" id="panel-assess" aria-labelledby="tab-assess">
+          <h3>Assess and plan</h3>
+          <p>We start with how your business works today, not with a tool.</p>
+          <ul>
+            <li>Understand your goals, processes and the tools you already use.</li>
+            <li>Pick the tasks where AI can help most.</li>
+            <li>Agree a clear, practical plan before anything is built.</li>
+          </ul>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-build" aria-labelledby="tab-build">
+          <h3>Design and build</h3>
+          <p>We build or configure solutions around your tools and your people.</p>
+          <ul>
+            <li>Workflow automations for repetitive tasks.</li>
+            <li>AI assistants and chatbots for customers or your team.</li>
+            <li>Integrations with the systems you already rely on.</li>
+          </ul>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-insights" aria-labelledby="tab-insights">
+          <h3>Insights and analytics</h3>
+          <p>We turn the information you already have into clearer decisions.</p>
+          <ul>
+            <li>Reports on sales, customer and operations data.</li>
+            <li>Insights surfaced from data that is hard to see today.</li>
+            <li>Clear reporting that supports everyday decisions.</li>
+          </ul>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-deliver" aria-labelledby="tab-deliver">
+          <h3>Deliver and adopt</h3>
+          <p>We work alongside your team from the first conversation through delivery.</p>
+          <ul>
+            <li>Roll out in a way your staff can use from day one.</li>
+            <li>Practical workshops and coaching so your team uses AI tools confidently and responsibly.</li>
+            <li>Support your people through the change.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="related">
   <div class="section-inner"><div class="narrow">
     <h2 class="section-title">Learn more</h2>
@@ -205,6 +323,38 @@ section{padding:4.5rem 5%}
     <a href="/privacy">Privacy</a>
   </nav>
 </footer>
+
+<script>
+/* Tabs: click or use arrow keys, Home and End. Without JavaScript all four stages are simply listed. */
+(function(){
+  var root = document.querySelector("[data-tabs]");
+  if(!root) return;
+  var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
+  var panels = tabs.map(function(t){ return document.getElementById(t.getAttribute("aria-controls")); });
+  root.classList.add("js");
+  function select(i, focus){
+    tabs.forEach(function(t, n){
+      var on = n === i;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      panels[n].hidden = !on;
+    });
+    if(focus) tabs[i].focus();
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener("click", function(){ select(i, false); });
+    t.addEventListener("keydown", function(e){
+      var k = e.key, n = null;
+      if(k === "ArrowDown" || k === "ArrowRight") n = (i + 1) % tabs.length;
+      else if(k === "ArrowUp" || k === "ArrowLeft") n = (i - 1 + tabs.length) % tabs.length;
+      else if(k === "Home") n = 0;
+      else if(k === "End") n = tabs.length - 1;
+      if(n !== null){ e.preventDefault(); select(n, true); }
+    });
+  });
+  select(0, false);
+})();
+</script>
 
 <script>
 (function(){ var y = document.getElementById("year"); if(y) y.textContent = new Date().getFullYear(); })();
