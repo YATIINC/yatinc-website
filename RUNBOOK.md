@@ -41,6 +41,7 @@ Last reviewed: 2026-12-07. If something here is out of date, fix it in the same 
 | `index.html` | The home page (all sections, the contact form script, search data) |
 | `solutions.html` | Solutions catalog page, served at `/solutions`. Its offering cards repeat the Services text on the home page, so change both together |
 | `solutions/ai.html` | Artificial Intelligence detail page, served at `/solutions/ai`. Use it as the template for other service pages |
+| `solutions/ai-for-small-business.html` | AI for small business page, served at `/solutions/ai-for-small-business`. Same template as the AI page |
 | `privacy.html` | Privacy policy, served at `/privacy` |
 | `styles.css` | Shared fonts, colors, top bar and footer, used by both pages |
 | `fonts/inter-latin.woff2` | The Inter font, hosted on our own site |

@@ -16,6 +16,7 @@ This folder is for the team only. It is **not published** to the website (see `.
 | `screenshots/privacy-desktop.png`, `privacy-mobile.png` | The privacy page as published on 2026-12-07 | Reference |
 | `screenshots/solutions-desktop.png`, `solutions-mobile.png` | The Solutions page as built on 2026-12-07 (draft until merged) | Reference |
 | `screenshots/solutions-ai-desktop.png`, `solutions-ai-mobile.png` | The AI detail page (`/solutions/ai`) as built on 2026-12-07 (draft until merged) | Reference |
+| `screenshots/solutions-ai-small-business-desktop.png`, `solutions-ai-small-business-mobile.png` | The AI for small business page (`/solutions/ai-for-small-business`) as built on 2026-12-07 (draft until merged) | Reference |
 
 The screenshots are a snapshot. They are not updated automatically, so when the design changes in a visible way, replace them.
 
