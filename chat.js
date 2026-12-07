@@ -87,7 +87,9 @@
   launcher.setAttribute("aria-haspopup", "dialog");
   launcher.setAttribute("aria-expanded", "false");
   launcher.setAttribute("aria-controls", "yc-panel");
-  launcher.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>';
+  // The YATI logo in a white circle, with a small chat-bubble badge so it still reads as "chat" on its own.
+  launcher.innerHTML = '<span class="yc-logo"><img src="/logo.png" width="26" height="25" alt="" onerror="this.remove()"/></span>' +
+    '<svg class="yc-bubble" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>';
   var launcherText = el("span", "", "Ask our AI assistant");
   launcher.appendChild(launcherText);
 
@@ -98,6 +100,8 @@
   panel.setAttribute("aria-labelledby", "yc-title");
 
   var head = el("div", "yc-head");
+  var avatar = el("span", "yc-avatar");
+  avatar.innerHTML = '<img src="/logo.png" width="26" height="25" alt="" onerror="this.remove()"/>';
   var title = el("h2", "yc-title", NAME);
   title.id = "yc-title";
   title.appendChild(el("span", "yc-badge", "AI"));
@@ -107,7 +111,7 @@
   closeBtn.type = "button";
   closeBtn.setAttribute("aria-label", "Close chat");
   closeBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
-  head.appendChild(title); head.appendChild(newBtn); head.appendChild(closeBtn);
+  head.appendChild(avatar); head.appendChild(title); head.appendChild(newBtn); head.appendChild(closeBtn);
 
   var log = el("div", "yc-log");
   log.setAttribute("role", "log");
