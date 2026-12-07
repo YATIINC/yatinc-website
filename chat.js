@@ -372,6 +372,10 @@
   }
 
   launcher.addEventListener("click", openPanel);
+  /* Any element marked data-open-chat (for example the "Ask Yati" button by the contact form) opens the window.
+     Those elements start hidden and are shown here, so visitors without JavaScript never see a dead button. */
+  var openers = document.querySelectorAll("[data-open-chat]");
+  for (var oi = 0; oi < openers.length; oi++) { openers[oi].hidden = false; openers[oi].addEventListener("click", openPanel); }
   closeBtn.addEventListener("click", closePanel);
   newBtn.addEventListener("click", reset);
   document.addEventListener("keydown", function(e){ if (open && e.key === "Escape") closePanel(); });

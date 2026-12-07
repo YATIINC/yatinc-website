@@ -160,6 +160,7 @@ The chat window answers visitor questions from `api/_lib/knowledge.md` and behav
 - **Per-visitor limits:** the function limits each visitor per server instance. For a firm limit also add a Vercel Firewall rate-limit rule on `/api/chat` (Vercel, Firewall).
 
 ### Contact form
+- The "Prefer to chat? Ask Yati (AI)" button beside the form opens the chat window. Any element with the attribute `data-open-chat` does the same (`chat.js` shows it only when the chat works, so visitors without JavaScript never see a dead button).
 - It posts to Web3Forms and emails each message to the address registered with the access key. The key is `ACCESS_KEY` in the script at the bottom of `index.html`. It is meant to be public.
 - **Test it** after any change to the form: submit a message on staging and confirm it arrives.
 - **Replace the key** (for example if messages stop arriving): get the new key from the Web3Forms dashboard, change `ACCESS_KEY`, publish through staging.
