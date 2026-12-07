@@ -15,6 +15,7 @@ This folder is for the team only. It is **not published** to the website (see `.
 | `screenshots/home-desktop.png`, `home-mobile.png` | The home page as published on 2026-12-07 | Reference |
 | `screenshots/privacy-desktop.png`, `privacy-mobile.png` | The privacy page as published on 2026-12-07 | Reference |
 | `screenshots/solutions-desktop.png`, `solutions-mobile.png` | The Solutions page as built on 2026-12-07 (draft until merged) | Reference |
+| `screenshots/solutions-ai-desktop.png`, `solutions-ai-mobile.png` | The AI detail page (`/solutions/ai`) as built on 2026-12-07 (draft until merged) | Reference |
 
 The screenshots are a snapshot. They are not updated automatically, so when the design changes in a visible way, replace them.
 
@@ -26,6 +27,8 @@ Three options were compared in `mockups/font-options.png`: (1) a serif for headi
 **Colors** (defined in `styles.css`): honey `#F5B922` and dark honey `#D4960A` for accents, olive `#3D4A1E` for headings and buttons, cream `#FFFBF0` for the page background, bark `#2B2416` for text, warm gray `#7A7060` for secondary text.
 
 **Solutions page:** a banner-style hero, a short intro beside a decorative collage (drawn in CSS, not real product screens), and the six services grouped as "Deliver and change" and "Technology". The offering text is the same as the Services section on the home page.
+
+**Service detail pages:** `solutions/ai.html` is the template: breadcrumb, title and tagline, a wide banner, an Overview, "How we can help", related services and a closing call to action. The banner is an original hexagon-and-circuit drawing in the brand colors (inline SVG, a nod to the hive logo). **No third-party photos or text are used on any page**; all copy and graphics are original. If you add imagery, use only photos or illustrations the company owns or has licensed.
 
 **Logo:** the hive artwork is in `logo.png` (icon only) and `logo-full.png` (icon with its own "YATI INC" lettering). The lettering inside `logo-full.png` is part of the artwork and is not Inter.
 
