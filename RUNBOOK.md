@@ -246,6 +246,17 @@ Before changing nameservers, export the whole zone (Cloudflare **DNS → Records
 - [ ] Run `npm run check:assistant` (about 30 real questions, a few cents). Read any FAIL reply. See the assistant section in section 4.
 - [ ] Open a made-up address such as `https://yatinc.us/nope` and confirm the friendly 404 page shows.
 
+### One-time setup: automatic alerts and a safety lock
+
+**Uptime alert (free, about 5 minutes).** The monthly list above only catches a problem once a month. A free monitor such as UptimeRobot checks every 5 minutes and emails you.
+1. Create a free account (use an inbox that is read daily, for example `info@yatinc.us`).
+2. Add a monitor, type **HTTP(s)**, URL `https://yatinc.us`, interval 5 minutes. This catches the whole site being down.
+3. Add a second monitor, type **Keyword**, URL `https://yatinc.us/api/chat`, keyword `"status":"ok"`, alert when the keyword does **not** exist. This catches the assistant function failing. It does not call the AI, so it costs nothing, and it does not prove the AI key still works: the monthly `npm run check:assistant` does that.
+4. Set the alert contact to email, and test it once by pausing and resuming a monitor.
+When an alert fires, follow section 8 (Troubleshooting).
+
+**Protect `main` (one minute, GitHub).** This stops an accidental force-push or deletion of the live branch. Normal merges still work, so the staging-to-main steps in section 3 do not change. In GitHub open the repository, **Settings**, **Rules**, **Rulesets**, **New branch ruleset**: name `protect-main`, Enforcement **Active**, Target branches **Include default branch**, tick **Restrict deletions** and **Block force pushes**, then **Create**. If you ever need to rewrite history on purpose, set the ruleset to Disabled first, then back to Active. (Status on 2026-12-08: not yet set; it must be done in the GitHub web page because this session's access cannot change repository settings.)
+
 ### Quarterly
 - [ ] Check domain auto-renew and expiry dates in GoDaddy (section 10).
 - [ ] Review who has access to each account (section 2).
