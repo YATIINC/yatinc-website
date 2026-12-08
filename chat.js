@@ -84,10 +84,11 @@
   var launcher = el("button", "yc-launcher");
   launcher.type = "button";
   launcher.setAttribute("aria-haspopup", "dialog");
+  launcher.setAttribute("aria-label", "Chat with Yati (AI)");
   launcher.setAttribute("aria-expanded", "false");
   launcher.setAttribute("aria-controls", "yc-panel");
   // The YATI logo in a white circle, with a small chat-bubble badge so it still reads as "chat" on its own.
-  launcher.innerHTML = '<span class="yc-logo"><img src="/logo.png" width="26" height="25" alt="" onerror="this.remove()"/></span>' +
+  launcher.innerHTML = '<span class="yc-logo"><img src="/logo-nav.png" width="26" height="25" alt="" onerror="this.remove()"/></span>' +
     '<svg class="yc-bubble" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>';
   var launcherText = el("span", "", "Chat with Yati (AI)");
   launcher.appendChild(launcherText);
@@ -100,7 +101,7 @@
 
   var head = el("div", "yc-head");
   var avatar = el("span", "yc-avatar");
-  avatar.innerHTML = '<img src="/logo.png" width="26" height="25" alt="" onerror="this.remove()"/>';
+  avatar.innerHTML = '<img src="/logo-nav.png" width="26" height="25" alt="" onerror="this.remove()"/>';
   var title = el("h2", "yc-title", NAME);
   title.id = "yc-title";
   title.appendChild(el("span", "yc-badge", "AI"));

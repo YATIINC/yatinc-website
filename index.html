@@ -69,7 +69,7 @@
 .hero-badge{
   display:inline-flex;align-items:center;gap:8px;
   background:var(--honey-light);border:1px solid #F0D87A;
-  color:var(--honey-dark);font-size:0.8125rem;font-weight:600;
+  color:var(--honey-text);font-size:0.8125rem;font-weight:600;
   letter-spacing:0.06em;text-transform:uppercase;
   padding:0.35rem 1rem;border-radius:100px;margin-bottom:2rem;
 }
@@ -79,7 +79,7 @@
   line-height:1.08;color:var(--olive);letter-spacing:-0.03em;
   margin-bottom:1.25rem;font-weight:700;
 }
-.hero h1 .accent{color:var(--honey-dark)}
+.hero h1 .accent{color:var(--honey-accent)}
 .hero p{
   font-size:1.1875rem;color:var(--warm-gray);
   max-width:36em;margin:0 auto 2.5rem;line-height:1.65;
@@ -120,7 +120,7 @@ section{padding:5.5rem 5%}
 .section-label{
   display:inline-flex;align-items:center;gap:6px;
   font-size:0.8125rem;font-weight:600;letter-spacing:0.1em;
-  text-transform:uppercase;color:var(--honey-dark);margin-bottom:0.75rem;
+  text-transform:uppercase;color:var(--honey-text);margin-bottom:0.75rem;
 }
 .section-label::before{content:'';width:20px;height:2px;background:var(--honey);display:block}
 .section-title{
@@ -192,7 +192,7 @@ section{padding:5.5rem 5%}
 /* CONTACT */
 #contact{background:var(--olive)}
 #contact .section-title{color:#fff}
-#contact .section-sub{color:#a8b87a}
+#contact .section-sub{color:#b4c38a}
 #contact .section-label{color:var(--honey)}
 #contact .section-label::before{background:var(--honey)}
 .contact-layout{
@@ -235,7 +235,7 @@ section{padding:5.5rem 5%}
 .form-status{font-size:0.9375rem;line-height:1.5;min-height:1.5em;margin:0}
 .form-status.ok{color:var(--honey)}
 .form-status.err{color:#ffb4a8}
-.form-note{font-size:0.8125rem;line-height:1.5;color:#a8b87a;margin:0}
+.form-note{font-size:0.8125rem;line-height:1.5;color:#b4c38a;margin:0}
 .form-note a{text-decoration:underline;text-underline-offset:2px}
 .form-note a:hover{color:#fff}
 .nav-cta,.btn-primary,.btn-outline{font-family:var(--font-body)}
@@ -296,7 +296,7 @@ section{padding:5.5rem 5%}
       </div>
       <figure class="logo-map">
         <div class="logo-map-art">
-          <img src="logo-full.png" width="648" height="800" alt="The YATI INC logo: a golden beehive hanging from a tree branch, with the name YATI INC in thin lettering below" onerror="this.remove()"/>
+          <picture><source type="image/webp" srcset="logo-full.webp"/><img src="logo-full.png" width="648" height="800" alt="The YATI INC logo: a golden beehive hanging from a tree branch, with the name YATI INC in thin lettering below" onerror="this.remove()"/></picture>
         </div>
         <figcaption>
           <p class="logo-more"><a href="#hive">Read the story of our symbol ↓</a></p>
@@ -424,7 +424,7 @@ section{padding:5.5rem 5%}
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">
-    <img src="logo.png" alt="" onerror="this.remove()"/>
+    <img src="/logo-nav.png" width="29" height="28" alt="" onerror="this.remove()"/>
     <span>YATI INC</span>
   </div>
   <div>© <span id="year">2026</span> YATI INC. All rights reserved.</div>
