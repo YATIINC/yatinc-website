@@ -37,5 +37,11 @@
       "maxDuration": 30,
       "includeFiles": "api/_lib/**"
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/google3c70da4f29085930.html",
+      "destination": "/verification/google3c70da4f29085930.txt"
+    }
+  ]
 }
