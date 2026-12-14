@@ -9,6 +9,6 @@
     "check:assistant": "node test/assistant-check.js"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.18.0"
+    "@anthropic-ai/sdk": "^1.20.0"
   }
 }
