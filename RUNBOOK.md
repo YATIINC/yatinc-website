@@ -205,7 +205,8 @@ All domains are attached to the Vercel project (**Settings → Domains**). The r
 | `@` | MX | `mx1-us1.ppe-hosted.com` (10), `mx2-us1.ppe-hosted.com` (20) | DNS only |
 | `@` | TXT | SPF: `v=spf1 a:dispatch-us.ppe-hosted.com include:secureserver.net include:spf.protection.outlook.com -all` | DNS only |
 | `_dmarc` | TXT | `v=DMARC1; p=none; rua=mailto:info@yatinc.us` | DNS only |
-| `@` | TXT | `google-site-verification=…` (Search Console) | DNS only |
+| `@` | TXT | `google-site-verification=2NJWDiky…` (Search Console, first record) | DNS only |
+| `@` | TXT | `google-site-verification=cePGNP9g…` (Search Console, second record, seen in DNS on 2026-12-14) | DNS only |
 | `@` | TXT | `NETORGFT…onmicrosoft.com` (Microsoft 365 verification) | DNS only |
 | `autodiscover`, `lyncdiscover`, `msoid`, `sip`, `email` | CNAME | Microsoft / GoDaddy mail hosts | **DNS only** |
 | `_sipfederationtls._tcp`, `_sip._tls` | SRV | Microsoft Teams / Skype hosts | DNS only |
