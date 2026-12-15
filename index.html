@@ -473,7 +473,7 @@ section{padding:5.5rem 5%}
       body: JSON.stringify(data)
     }).then(function(r){ return r.json().then(function(j){ return {ok: r.ok && j.success, j: j}; }); })
       .then(function(res){
-        if(res.ok){ form.reset(); show("Thanks, your message is on its way. We'll get back to you within one business day.", "ok"); }
+        if(res.ok){ form.reset(); show("Thanks, your message is on its way. We typically reply within one business day.", "ok"); }
         else { show("Sorry, that didn't send. Please try again or email info@yatinc.us.", "err"); }
       })
       .catch(function(){ show("Sorry, that didn't send. Please try again or email info@yatinc.us.", "err"); })
