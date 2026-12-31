@@ -72,6 +72,7 @@ Practical AI that fits the way a small team works. Four offerings:
 Page: https://yatinc.us/solutions/ai-for-small-business
 
 All solutions overview: https://yatinc.us/solutions
+Frequently asked questions: https://yatinc.us/faq (short answers on services, who YATI INC works with, AI for small business, getting started and response time; it has no prices or timelines). Answer the question yourself first; mention this page only when the visitor asks for an FAQ or wants an overview to read.
 Privacy policy: https://yatinc.us/privacy
 
 ## How small-business AI work usually goes

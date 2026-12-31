@@ -128,10 +128,13 @@ The address and email live in the same files.
 
 ### Add a page
 1. Create the page and link `/styles.css` and the font preload, as `privacy.html` does.
-2. Add a link to it from the footer of both pages.
+2. Add a link to it from the footer of every page (home, solutions, the pages in `solutions/`, FAQ, privacy and 404).
 3. Add its address to `sitemap.xml`.
 4. Give it its own title, description, canonical link and share tags.
 5. Publish through staging as in section 3. Then, in Search Console, you can use **URL Inspection → Request indexing**.
+
+### Update the FAQ page
+`/faq` (`faq.html`) repeats facts that also live elsewhere: the services, the small-business AI steps, the response time, the booking link and the logo story. When one of those changes, change it here, on its own page and in `api/_lib/knowledge.md` together. Only publish answers the owner has approved: prices, timelines, location and client details are left out on purpose, and `npm test` fails if the page mentions a phone link, a dollar amount, "free" or a guarantee. When you approve one of those answers, update that test in the same change.
 
 ### Change colors or fonts
 Edit `styles.css`. The whole site uses one typeface (Inter), and colors are the variables at the top of that file. Check the home page and `/privacy` afterwards.
@@ -163,7 +166,7 @@ The chat window answers visitor questions from `api/_lib/knowledge.md` and behav
 - **Per-visitor limits:** the function limits each visitor per server instance. For a firm limit also add a Vercel Firewall rate-limit rule on `/api/chat` (Vercel, Firewall).
 
 ### Book a call link
-The "Book a 30-minute call" button in the contact section and the assistant both use one Calendly page, `https://calendly.com/yatinc-info/30min` (event type "30 Minute Meeting", Google Meet, booked under the Calendly account for info@yatinc.us). To change it, search for `calendly.com` and update it in `index.html`, `chat.js` (`LINKS`), `api/_lib/knowledge.md`, `test/run-tests.js`, `test/assistant-check.js` and `design/chatbot/fact-sheet.md`. The privacy policy names Calendly as a service provider; keep that while the link exists. If you turn the Calendly event off, remove the button and the knowledge line first, or visitors will land on an error page.
+The "Book a 30-minute call" button in the contact section and the assistant both use one Calendly page, `https://calendly.com/yatinc-info/30min` (event type "30 Minute Meeting", Google Meet, booked under the Calendly account for info@yatinc.us). To change it, search for `calendly.com` and update it in `index.html`, `chat.js` (`LINKS`), `api/_lib/knowledge.md`, `test/run-tests.js`, `test/assistant-check.js`, `faq.html` and `design/chatbot/fact-sheet.md`. The privacy policy names Calendly as a service provider; keep that while the link exists. If you turn the Calendly event off, remove the button and the knowledge line first, or visitors will land on an error page.
 
 ### Contact form
 - The "Prefer to chat? Ask Yati (AI)" button beside the form opens the chat window. Any element with the attribute `data-open-chat` does the same (`chat.js` shows it only when the chat works, so visitors without JavaScript never see a dead button).

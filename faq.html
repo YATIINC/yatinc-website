@@ -56,12 +56,14 @@ main{padding:4.5rem 5% 5rem}
 .faq .answer strong{color:var(--bark);font-weight:600}
 .faq-cta{margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:0.75rem}
 .faq-cta p{width:100%;color:#4f4636;font-size:1.0625rem}
-.faq-cta a{
-  display:inline-block;padding:0.8rem 1.4rem;border-radius:100px;font-weight:600;text-decoration:none;
-  background:var(--honey);color:var(--bark);
+.faq-cta a,.faq-cta button{
+  display:inline-block;padding:0.8rem 1.4rem;border-radius:100px;font:inherit;font-weight:600;text-decoration:none;
+  background:var(--honey);color:var(--bark);border:2px solid var(--honey);cursor:pointer;
 }
-.faq-cta a.alt{background:transparent;border:2px solid var(--olive);color:var(--olive)}
-.faq-cta a:hover{filter:brightness(0.96)}
+.faq-cta .alt{background:transparent;border-color:var(--olive);color:var(--olive)}
+.faq-cta [hidden]{display:none}
+.faq-cta a:hover,.faq-cta button:hover{filter:brightness(0.96)}
+.faq-cta .alt:hover{filter:none;background:var(--honey-light)}
 @media(max-width:640px){
   main{padding:3rem 5% 4rem}
 }
@@ -176,6 +178,7 @@ main{padding:4.5rem 5% 5rem}
       <p>Still have a question?</p>
       <a href="/#contact">Contact us</a>
       <a class="alt" href="https://calendly.com/yatinc-info/30min" target="_blank" rel="noopener">Book a 30-minute call</a>
+      <button type="button" class="alt" data-open-chat hidden>Ask Yati (AI)</button>
     </div>
   </article>
 </main>

@@ -107,6 +107,7 @@ const ip = () => ({ "x-forwarded-for": "10.0.0." + ++ipCounter });
     assert.ok(s.includes("https://calendly.com/yatinc-info/30min"), "booking link present");
     assert.ok(s.includes("typically responds within one business day"), "confirmed response time present");
     assert.ok(s.includes("25+ years") && s.includes("98% satisfaction") && s.includes("20+ clients") && s.includes("20+ industries"), "confirmed figures present");
+    assert.ok(s.includes("https://yatinc.us/faq"), "FAQ page known");
     assert.ok(!/<!--/.test(s), "no comment markers");
     assert.ok(s.includes("beehive") && s.includes("https://yatinc.us/#hive"), "logo story present");
   });
