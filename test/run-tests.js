@@ -102,7 +102,7 @@ const ip = () => ({ "x-forwarded-for": "10.0.0." + ++ipCounter });
   await t("system prompt has instructions and facts, and no pending or unapproved facts", async () => {
     const s = handler._internals.systemText();
     assert.ok(s.includes("You are an AI") && s.includes("Your name is Yati"), "instructions present");
-    assert.ok(s.includes("info@yatinc.us") && !s.includes("219-6114"), "email present, no phone number");
+    assert.ok(s.includes("info@yatinc.us") && !/\(?\b\d{3}\)?[\s.-]*\d{3}[\s.-]*\d{4}\b/.test(s), "email present, no phone number");
     assert.ok(!s.includes("PENDING") && !s.includes("Census"), "pending facts excluded");
     assert.ok(s.includes("https://calendly.com/yatinc-info/30min"), "booking link present");
     assert.ok(s.includes("typically responds within one business day"), "confirmed response time present");

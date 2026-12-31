@@ -261,6 +261,19 @@ When an alert fires, follow section 8 (Troubleshooting).
 
 **Protect `main` (one minute, GitHub).** This stops an accidental force-push or deletion of the live branch. Normal merges still work, so the staging-to-main steps in section 3 do not change. In GitHub open the repository, **Settings**, **Rules**, **Rulesets**, **New branch ruleset**: name `protect-main`, Enforcement **Active**, Target branches **Include default branch**, tick **Restrict deletions** and **Block force pushes**, then **Create**. If you ever need to rewrite history on purpose, set the ruleset to Disabled first, then back to Active. (Status on 2026-12-08: not yet set; it must be done in the GitHub web page because this session's access cannot change repository settings.)
 
+### Before making the GitHub repository private
+Do these in order. The Vercel team is on **Pro** (checked 2026-12-31), so a private repository is allowed, but **deployments can stop** if the first two steps are skipped.
+
+Why: for a private repository Vercel only deploys a commit when its **author** is a member of the Vercel team ([Vercel docs](https://vercel.com/docs/git#deploying-private-git-repositories)). Commits made by Claude are authored as `Claude <noreply@anthropic.com>`, which is not a team member.
+
+1. In Vercel, team **Settings → Members → Collaboration**, choose **Manual Approval**. With Auto Approval, a new commit author who has a Vercel account can be added as a paid seat without asking.
+2. Decide whose name goes on commits: an email that is verified on the YATIINC GitHub account, with that GitHub account connected to the Vercel login. GitHub's private `...@users.noreply.github.com` address (GitHub **Settings → Emails**) keeps your real email out of the history. Tell Claude to use it for commits.
+3. In GitHub: repository **Settings → General → Danger Zone → Change visibility → Private**.
+4. Test at once: push a small change to a working branch and check that Vercel builds a preview. If it does not, set the repository back to public while you sort it out. The live site stays up either way, because it does not redeploy by itself.
+5. The `protect-main` ruleset is only enforced on private repositories with a paid GitHub plan (Pro or higher). On the free plan, `main` loses that protection.
+
+Going private hides the old commits from new visitors. It does not recall copies somebody has already made.
+
 ### Quarterly
 - [ ] Check domain auto-renew and expiry dates in GoDaddy (section 10).
 - [ ] Review who has access to each account (section 2).

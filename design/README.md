@@ -13,8 +13,9 @@ This folder is for the team only. It is **not published** to the website (see `.
 | `mockups/font-options.html` | Source of that comparison | Decision record |
 | `mockups/share-image-v1-serif.png` | First version of the share image (serif headings) | **Superseded** by the Inter version |
 | `mockups/bee-options.html`, `bee-options.png`, `bee-a-worker.svg`, `bee-b-round.svg`, `bee-c-line.svg` | Three candidate bee avatars for the chat assistant (worker bee, round bee, line bee) shown next to the current hive avatar. Original drawings in the logo's colors. Option A (worker bee, `bee.svg` at the site root) is now used beside each assistant reply on the branch; B and C are kept for reference | Reference |
-| `screenshots/home-desktop.png`, `home-mobile.png` | The home page as published on 2026-12-07 | Reference |
-| `screenshots/privacy-desktop.png`, `privacy-mobile.png` | The privacy page as published on 2026-12-07 | Reference |
+| `screenshots/home-desktop.png`, `home-mobile.png` | The top of the home page, retaken 2026-12-31 (current figures and colors) | Reference |
+| `screenshots/privacy-desktop.png`, `privacy-mobile.png` | The top of the privacy page, retaken 2026-12-31 | Reference |
+| `screenshots/faq-desktop.png`, `faq-mobile.png` | The top of the FAQ page (`/faq`), 2026-12-31 | Reference |
 | `screenshots/solutions-desktop.png`, `solutions-mobile.png` | The Solutions page as built on 2026-12-07 (draft until merged) | Reference |
 | `screenshots/solutions-ai-desktop.png`, `solutions-ai-mobile.png` | The AI detail page (`/solutions/ai`) as built on 2026-12-07 (draft until merged) | Reference |
 | `screenshots/solutions-ai-small-business-desktop.png`, `solutions-ai-small-business-mobile.png` | The AI for small business page (`/solutions/ai-for-small-business`) as built on 2026-12-07 (draft until merged) | Reference |
@@ -30,7 +31,7 @@ The screenshots are a snapshot. They are not updated automatically, so when the 
 **Typeface: Inter, one font for everything (decided 2026-12-07).**
 Three options were compared in `mockups/font-options.png`: (1) a serif for headings with Inter for body, as the site first launched; (2) the same serif with a steadier cut; (3) Inter only. Inter only was chosen because it looks more modern and tech-forward, matches the clean lettering of the logo better, and is simpler, with one font and nothing to mismatch. The font file is hosted on our own site (`fonts/inter-latin.woff2`), so no visitor data goes to Google.
 
-**Colors** (defined in `styles.css`): honey `#F5B922` and dark honey `#D4960A` for accents, olive `#3D4A1E` for headings and buttons, cream `#FFFBF0` for the page background, bark `#2B2416` for text, warm gray `#7A7060` for secondary text.
+**Colors** (defined in `styles.css`): honey `#F5B922` and dark honey `#D4960A` for accents, olive `#3D4A1E` for headings and buttons, cream `#FFFBF0` for the page background, bark `#2B2416` for text, warm gray `#716757` for secondary text, plus two darker golds that pass contrast: `#8A6100` for small text and `#B27800` for the large hero word.
 
 **Solutions page:** a banner-style hero, a short intro beside a decorative collage (drawn in CSS, not real product screens), and the six services grouped as "Deliver and change" and "Technology". The offering text is the same as the Services section on the home page.
 
