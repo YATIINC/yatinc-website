@@ -111,6 +111,21 @@ const ip = () => ({ "x-forwarded-for": "10.0.0." + ++ipCounter });
     assert.ok(s.includes("beehive") && s.includes("https://yatinc.us/#hive"), "logo story present");
   });
 
+  await t("FAQ page is listed, linked from every footer, and makes no unapproved promises", async () => {
+    const fs = require("fs"), path = require("path");
+    const root = path.join(__dirname, "..");
+    const faq = fs.readFileSync(path.join(root, "faq.html"), "utf8");
+    assert.ok(fs.readFileSync(path.join(root, "sitemap.xml"), "utf8").includes("https://yatinc.us/faq</loc>"), "in sitemap");
+    assert.ok(/<link rel="canonical" href="https:\/\/yatinc\.us\/faq"\/>/.test(faq), "canonical set");
+    assert.ok(!/tel:|\$\d|\bfree\b|guarantee/i.test(faq), "no phone, price, free or guarantee claims");
+    assert.ok(faq.includes("typically responds within one business day"), "response time says typically");
+    const pages = ["index.html", "solutions.html", "privacy.html", "404.html", ...fs.readdirSync(path.join(root, "solutions")).map((f) => "solutions/" + f)];
+    for (const p of pages) {
+      const html = fs.readFileSync(path.join(root, p), "utf8");
+      assert.ok(html.includes('<a href="/faq">FAQ</a>'), p + " links to the FAQ");
+    }
+  });
+
   await t("rejects bad conversations", async () => {
     const bad = [
       [], "nope", [user("")], [bot("hi")], [user("a"), user("b")],
